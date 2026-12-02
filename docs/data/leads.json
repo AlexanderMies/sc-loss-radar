@@ -1,84 +1,34 @@
 {
-  "generated_at": "2026-12-01T06:37:58.719988+00:00",
+  "generated_at": "2026-12-02T03:37:08.294300+00:00",
   "counts": {
-    "total": 86,
+    "total": 88,
     "priority": 0,
     "watch": 0,
-    "logged": 86
+    "logged": 88
   },
   "leads": [
     {
-      "title": "Vehicle crashes into Horry County business, causing significant damage",
-      "url": "https://www.wbtw.com/news/grand-strand/horry-county/vehicle-crashed-into-horry-county-business-causing-significant-damage/",
-      "source": "WBTW News 13",
+      "title": "2 hospitalized after North Charleston house fire die day after",
+      "url": "https://www.live5news.com/2026/12/01/2-hospitalized-after-north-charleston-house-fire-die-hospital/",
+      "source": "WCSC Live 5 News",
       "source_type": "outlet",
-      "published": "2026-11-30T18:36:31+00:00",
-      "summary": "HORRY COUNTY, S.C. (WBTW) -- A vehicle crashed into a commercial building along Dick Pond Road Monday afternoon, causing significant damage, according to Horry County Fire Rescue. Crews were dispatched at noon to the crash in the 3000 block of Dick Pond Road. No one was being taken to the hospital with injuries, officials said. [...]",
+      "published": "2026-12-01T21:56:51+00:00",
+      "summary": "Two people taken to the hospital after a house fire in North Charleston a week ago have now died.",
       "category": "fire",
-      "place": "",
-      "county": "Horry",
-      "query": "outlet:WBTW News 13",
-      "first_seen": "2026-12-01T06:37:38.368388+00:00",
-      "score": 21.0,
+      "place": "North Charleston",
+      "county": "Charleston",
+      "query": "outlet:WCSC Live 5 News",
+      "first_seen": "2026-12-02T03:36:46.144486+00:00",
+      "score": 18.0,
       "tier": "logged",
       "signals": [
-        "commercial_structure:hospital",
-        "scale:significant damage",
-        "-stale:12h"
+        "commercial_structure:hospital"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
-      "id": "aa133d7b5b4b",
-      "age_hours": 12.0
-    },
-    {
-      "title": "West Columbia apartment sees heavy fire, fire department says",
-      "url": "https://www.wistv.com/2026/11/30/west-columbia-apartment-sees-heavy-fire-fire-department-says/",
-      "source": "WIS News 10",
-      "source_type": "outlet",
-      "published": "2026-11-30T23:09:35+00:00",
-      "summary": "The West Columbia Fire Department reported a two-alarm apartment fire that occurred Sunday night.",
-      "category": "fire",
-      "place": "West Columbia",
-      "county": "Lexington",
-      "query": "outlet:WIS News 10",
-      "first_seen": "2026-12-01T06:37:17.400264+00:00",
-      "score": 19.8,
-      "tier": "logged",
-      "signals": [
-        "alarm_level:two-alarm",
-        "-stale:7h"
-      ],
-      "llm": null,
-      "cluster_size": 1,
-      "related": [],
-      "id": "7d6a7b363777",
-      "age_hours": 7.5
-    },
-    {
-      "title": "Mountain View Prep head football coach fired after 3 seasons",
-      "url": "https://www.wspa.com/sports/mountain-view-prep-head-football-coach-fired-after-3-seasons/",
-      "source": "WSPA 7News",
-      "source_type": "outlet",
-      "published": "2026-11-30T18:40:41+00:00",
-      "summary": "Mountain View Prep High School in Spartanburg making a head football coaching change as Gray Ramsey confirms he has been dismissed after three seasons. \n\nRamsey was the program\u2019s first head coach, going 22-3 in the first two seasons, and the Stars were 5-6 this season. The school plans to introduce his succesor on Tuesday.",
-      "category": "fire",
-      "place": "Spartanburg",
-      "county": "Spartanburg",
-      "query": "outlet:WSPA 7News",
-      "first_seen": "2026-12-01T06:37:37.777508+00:00",
-      "score": 9.1,
-      "tier": "logged",
-      "signals": [
-        "commercial_structure:school",
-        "-stale:12h"
-      ],
-      "llm": null,
-      "cluster_size": 1,
-      "related": [],
-      "id": "de5c0a1b5eb6",
-      "age_hours": 12.0
+      "id": "1957da3c17b8",
+      "age_hours": 5.7
     },
     {
       "title": "Charleston, Mount Pleasant warn of coastal flooding on Wednesday",
@@ -97,13 +47,130 @@
       "signals": [
         "commercial_structure:police department",
         "water_signals:flooding",
-        "-stale:155h"
+        "-stale:176h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "7902e6cec91c",
-      "age_hours": 155.0
+      "age_hours": 176.0
+    },
+    {
+      "title": "Spartanburg Fire Department welcomes new fire truck to fleet",
+      "url": "https://www.wspa.com/news/local-news/spartanburg-fire-department-welcomes-new-fire-truck-to-fleet/",
+      "source": "WSPA 7News",
+      "source_type": "outlet",
+      "published": "2026-12-01T19:00:19+00:00",
+      "summary": "The Spartanburg Fire Department welcomed a new fire truck to its fleet.",
+      "category": "fire",
+      "place": "Spartanburg",
+      "county": "Spartanburg",
+      "query": "outlet:WSPA 7News",
+      "first_seen": "2026-12-02T03:36:46.759433+00:00",
+      "score": 0.0,
+      "tier": "logged",
+      "signals": [
+        "-not_a_loss:new fire truck",
+        "-stale:9h"
+      ],
+      "llm": null,
+      "cluster_size": 1,
+      "related": [],
+      "id": "d86247d245e9",
+      "age_hours": 8.6
+    },
+    {
+      "title": "Man who shot at Darlington County deputies dies, SLED says",
+      "url": "https://www.wbtw.com/news/pee-dee/darlington-county/man-who-shot-at-darlington-county-deputies-dies-sled-says/",
+      "source": "WBTW News 13",
+      "source_type": "outlet",
+      "published": "2026-12-01T17:25:58+00:00",
+      "summary": "DARLINGTON COUNTY, S.C. (WBTW) -- The South Carolina Law Enforcement Division has released more details after a person fired at Darlington County deputies following a traffic stop last Friday. Following a pursuit, which ended on Santee River Drive, an armed man -- later identified by Darlington County Coroner Todd Hardee as Michael Woods, 39 -- [...]",
+      "category": "fire",
+      "place": "Darlington",
+      "county": "Darlington",
+      "query": "outlet:WBTW News 13",
+      "first_seen": "2026-12-02T03:36:47.663142+00:00",
+      "score": 0.0,
+      "tier": "logged",
+      "signals": [
+        "-stale:10h"
+      ],
+      "llm": null,
+      "cluster_size": 1,
+      "related": [],
+      "id": "3882af52f07f",
+      "age_hours": 10.2
+    },
+    {
+      "title": "It\u2019s winter weather preparedness week in South Carolina",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWTNPSHlCOU1lS1RYekpvUVRDOEdhZ3ZBbW9xNWRZMlJJT1RCOGthUTBKZmxid1RDTklGMTgtaGxrTXJmdXRYZGs2bkpLUlMzUktuTEZWS2tucGNnOFJPZVdPbHp6WUh4VkNhMzFjNE53OVFnbkQ1T20ybi1OcUIzN09KQlBaLTdyUEdJSw?oc=5",
+      "source": "WRDW",
+      "source_type": "google_news",
+      "published": "2026-12-01T15:42:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNWTNPSHlCOU1lS1RYekpvUVRDOEdhZ3ZBbW9xNWRZMlJJT1RCOGthUTBKZmxid1RDTklGMTgtaGxrTXJmdXRYZGs2bkpLUlMzUktuTEZWS2tucGNnOFJPZVdPbHp6WUh4VkNhMzFjNE53OVFnbkQ1T20ybi1OcUIzN09KQlBaLTdyUEdJSw?oc=5\" target=\"_blank\">It\u2019s winter weather preparedness week in South Carolina</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WRDW</font>",
+      "category": "water",
+      "place": "",
+      "county": "",
+      "query": "\"water damage\"",
+      "first_seen": "2026-12-02T03:36:22.182529+00:00",
+      "score": 0.0,
+      "tier": "logged",
+      "signals": [
+        "-stale:12h"
+      ],
+      "llm": null,
+      "cluster_size": 1,
+      "related": [],
+      "id": "21b0cf81db5a",
+      "age_hours": 11.9
+    },
+    {
+      "title": "Upstate woman found dead after shed fire",
+      "url": "https://www.wspa.com/news/overnight-fire-leaves-1-dead-in-anderson-co/",
+      "source": "WSPA 7News",
+      "source_type": "outlet",
+      "published": "2026-12-01T11:38:14+00:00",
+      "summary": "ANDERSON COUNTY, S.C. (WSPA) -- A woman is dead after a reported fire Monday night in Anderson. According to the Anderson County Coroner's Office, emergency crews were dispatched shortly after 11 p.m. to the 1200 block of Centerville Road, where a shed behind the home was on fire. Responders arrived to find 49-year-old Natalie Faye [...]",
+      "category": "fire",
+      "place": "Anderson",
+      "county": "Anderson",
+      "query": "outlet:WSPA 7News",
+      "first_seen": "2026-12-02T03:36:46.759302+00:00",
+      "score": 0.0,
+      "tier": "logged",
+      "signals": [
+        "-stale:16h"
+      ],
+      "llm": null,
+      "cluster_size": 1,
+      "related": [],
+      "id": "8c2539cb9f1c",
+      "age_hours": 16.0
+    },
+    {
+      "title": "STRUCTURE FIRE - PERSIMMON LANE\n\nAt 5:15 a.m., Horry County Fire Rescue was dispatched to a reported residential structure fire incident on Persimmon Lane, with smoke showing upon firefighter arrival.\n\nThis incident is under control.\n\nA residence sustained significant fire damage.\n\nThere are no reported injuries at this time.\n\nThe cause of this fire will be under investigation.\n\nCity of Conway Fire Department is assisting.\n\n#HCFR",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWkVQVFVTb0hZcDRURHdFZGQ5dzBrWUhQYVdITHR1X3ZLWDRvdkswSnpkNjhJNGZZZWQxa3ktdG5IcE53Ni16Ymo5ZGRneFJuOXlsYy05ZGRCaktJR3d3bC01VHVSRUNNQ1RQaUtQTXlkR1dNcFRJSmVadVFsalFVcndyaUM1RzlXbUY0UnVGMTZscjZveXNjS3JhQVlneFhwMWJiOTQxT3VybVhDSEF5ajJVWmdaZGpYbHZ2VzdVSmxtOHozcklzbDdodVVtWVJQOVNnNUQ2Q2JfVFd3YVRsOGg2MlM?oc=5",
+      "source": "Facebook",
+      "source_type": "google_news",
+      "published": "2026-12-01T10:58:24+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWkVQVFVTb0hZcDRURHdFZGQ5dzBrWUhQYVdITHR1X3ZLWDRvdkswSnpkNjhJNGZZZWQxa3ktdG5IcE53Ni16Ymo5ZGRneFJuOXlsYy05ZGRCaktJR3d3bC01VHVSRUNNQ1RQaUtQTXlkR1dNcFRJSmVadVFsalFVcndyaUM1RzlXbUY0UnVGMTZscjZveXNjS3JhQVlneFhwMWJiOTQxT3VybVhDSEF5ajJVWmdaZGpYbHZ2VzdVSmxtOHozcklzbDdodVVtWVJQOVNnNUQ2Q2JfVFd3YVRsOGg2MlM?oc=5\" target=\"_blank\">STRUCTURE FIRE - PERSIMMON LANE\n\nAt 5:15 a.m., Horry County Fire Rescue was dispatched to a reported residential structure fire incident on Persimmon Lane, with smoke showing upon firefighter arrival.\n\nThis incident is u",
+      "category": "fire",
+      "place": "Conway",
+      "county": "Horry",
+      "query": "\"second alarm\" fire",
+      "first_seen": "2026-12-02T03:36:18.507591+00:00",
+      "score": 0.0,
+      "tier": "logged",
+      "signals": [
+        "-single_family:residence",
+        "-stale:17h"
+      ],
+      "llm": null,
+      "cluster_size": 1,
+      "related": [],
+      "id": "668b5cf32860",
+      "age_hours": 16.6
     },
     {
       "title": "Future Charleston housing development discusses new flood hazard designation after raising elevation to 16 feet",
@@ -119,12 +186,14 @@
       "first_seen": "2026-12-01T06:37:37.679318+00:00",
       "score": 0.0,
       "tier": "logged",
-      "signals": [],
+      "signals": [
+        "-stale:23h"
+      ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "ded1c1fc8a6e",
-      "age_hours": 1.7
+      "age_hours": 22.7
     },
     {
       "title": "Family pet lost in Surfside Beach home kitchen fire",
@@ -140,12 +209,14 @@
       "first_seen": "2026-12-01T06:37:38.301324+00:00",
       "score": 0.0,
       "tier": "logged",
-      "signals": [],
+      "signals": [
+        "-stale:24h"
+      ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "4839357ea2f4",
-      "age_hours": 3.2
+      "age_hours": 24.1
     },
     {
       "title": "SCHP seeking information on fatal hit in run in Murrells Inlet",
@@ -161,12 +232,14 @@
       "first_seen": "2026-12-01T06:37:00.421735+00:00",
       "score": 0.0,
       "tier": "logged",
-      "signals": [],
+      "signals": [
+        "-stale:24h"
+      ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "e25347356eee",
-      "age_hours": 3.2
+      "age_hours": 24.2
     },
     {
       "title": "Little River woman heartbroken after fallen tree crushes truck passed down through three generations",
@@ -183,13 +256,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:6h"
+        "-stale:27h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "1e87e639c7e0",
-      "age_hours": 6.3
+      "age_hours": 27.3
     },
     {
       "title": "I-95 southbound lane closure planned in Florence County for repairs following crash",
@@ -206,13 +279,37 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:7h"
+        "-stale:28h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "5af956dc2269",
-      "age_hours": 6.8
+      "age_hours": 27.8
+    },
+    {
+      "title": "West Columbia apartment sees heavy fire, fire department says",
+      "url": "https://www.wistv.com/2026/11/30/west-columbia-apartment-sees-heavy-fire-fire-department-says/",
+      "source": "WIS News 10",
+      "source_type": "outlet",
+      "published": "2026-11-30T23:09:35+00:00",
+      "summary": "The West Columbia Fire Department reported a two-alarm apartment fire that occurred Sunday night.",
+      "category": "fire",
+      "place": "West Columbia",
+      "county": "Lexington",
+      "query": "outlet:WIS News 10",
+      "first_seen": "2026-12-01T06:37:17.400264+00:00",
+      "score": 0.0,
+      "tier": "logged",
+      "signals": [
+        "alarm_level:two-alarm",
+        "-stale:28h"
+      ],
+      "llm": null,
+      "cluster_size": 1,
+      "related": [],
+      "id": "7d6a7b363777",
+      "age_hours": 28.5
     },
     {
       "title": "Truck driver injured in collision with train near Irmo, deputies say",
@@ -229,13 +326,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:8h"
+        "-stale:29h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "d4d78007f031",
-      "age_hours": 7.8
+      "age_hours": 28.8
     },
     {
       "title": "Christmas tree safety: Here's what to know",
@@ -252,13 +349,62 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:9h"
+        "-stale:30h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "ca734e6cefe6",
-      "age_hours": 8.7
+      "age_hours": 29.7
+    },
+    {
+      "title": "Mountain View Prep head football coach fired after 3 seasons",
+      "url": "https://www.wspa.com/sports/mountain-view-prep-head-football-coach-fired-after-3-seasons/",
+      "source": "WSPA 7News",
+      "source_type": "outlet",
+      "published": "2026-11-30T18:40:41+00:00",
+      "summary": "Mountain View Prep High School in Spartanburg making a head football coaching change as Gray Ramsey confirms he has been dismissed after three seasons. \n\nRamsey was the program\u2019s first head coach, going 22-3 in the first two seasons, and the Stars were 5-6 this season. The school plans to introduce his succesor on Tuesday.",
+      "category": "fire",
+      "place": "Spartanburg",
+      "county": "Spartanburg",
+      "query": "outlet:WSPA 7News",
+      "first_seen": "2026-12-01T06:37:37.777508+00:00",
+      "score": 0.0,
+      "tier": "logged",
+      "signals": [
+        "commercial_structure:school",
+        "-stale:33h"
+      ],
+      "llm": null,
+      "cluster_size": 1,
+      "related": [],
+      "id": "de5c0a1b5eb6",
+      "age_hours": 32.9
+    },
+    {
+      "title": "Vehicle crashes into Horry County business, causing significant damage",
+      "url": "https://www.wbtw.com/news/grand-strand/horry-county/vehicle-crashed-into-horry-county-business-causing-significant-damage/",
+      "source": "WBTW News 13",
+      "source_type": "outlet",
+      "published": "2026-11-30T18:36:31+00:00",
+      "summary": "HORRY COUNTY, S.C. (WBTW) -- A vehicle crashed into a commercial building along Dick Pond Road Monday afternoon, causing significant damage, according to Horry County Fire Rescue. Crews were dispatched at noon to the crash in the 3000 block of Dick Pond Road. No one was being taken to the hospital with injuries, officials said. [...]",
+      "category": "fire",
+      "place": "",
+      "county": "Horry",
+      "query": "outlet:WBTW News 13",
+      "first_seen": "2026-12-01T06:37:38.368388+00:00",
+      "score": 0.0,
+      "tier": "logged",
+      "signals": [
+        "commercial_structure:hospital",
+        "scale:significant damage",
+        "-stale:33h"
+      ],
+      "llm": null,
+      "cluster_size": 1,
+      "related": [],
+      "id": "aa133d7b5b4b",
+      "age_hours": 33.0
     },
     {
       "title": "No injuries reported following 2-alarm apartment fire in West Columbia",
@@ -275,13 +421,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:26h"
+        "-stale:47h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "65045380f617",
-      "age_hours": 26.0
+      "age_hours": 46.9
     },
     {
       "title": "Police: Multiple shell casings found after shots fired at Upstate apartment complex",
@@ -299,13 +445,13 @@
       "tier": "logged",
       "signals": [
         "large_multifamily:apartment complex",
-        "-stale:35h"
+        "-stale:56h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "81d6f4bd7b6f",
-      "age_hours": 35.5
+      "age_hours": 56.5
     },
     {
       "title": "STRUCTURE FIRE - STEEP LANDING ROAD At 1:07 p.m., Horry County Fire Rescue was dispatched to a reported structure fire incident on Steep Landing Road in Conway. This incident is under control. A barn sustained significant fire damage. There are no",
@@ -323,7 +469,7 @@
       "tier": "logged",
       "signals": [
         "coverage:5_outlets",
-        "-stale:36h"
+        "-stale:57h"
       ],
       "llm": null,
       "cluster_size": 5,
@@ -350,7 +496,7 @@
         }
       ],
       "id": "32145e6cdde2",
-      "age_hours": 35.8
+      "age_hours": 56.8
     },
     {
       "title": "Small Business Saturday brings shoppers to local Upstate businesses",
@@ -367,13 +513,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:37h"
+        "-stale:58h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "24cc6ac3e637",
-      "age_hours": 37.2
+      "age_hours": 58.2
     },
     {
       "title": "Multiple shots fired into crowd, Marion County Sheriff's Office says",
@@ -390,13 +536,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:39h"
+        "-stale:60h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "53b6d602524b",
-      "age_hours": 39.4
+      "age_hours": 60.3
     },
     {
       "title": "Charleston opens new downtown parking lot in time for the holidays",
@@ -413,13 +559,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:45h"
+        "-stale:66h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "d1905e86e9f4",
-      "age_hours": 44.6
+      "age_hours": 65.6
     },
     {
       "title": "Upstate home hit by gunfire, police investigating",
@@ -436,13 +582,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:55h"
+        "-stale:76h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "5753a5580fae",
-      "age_hours": 55.0
+      "age_hours": 76.0
     },
     {
       "title": "6 injured in I-95 crashes, Florence County says",
@@ -459,13 +605,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:57h"
+        "-stale:78h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "8fe306d9db50",
-      "age_hours": 57.3
+      "age_hours": 78.2
     },
     {
       "title": "Spartanburg home damaged in Saturday morning shooting: Police",
@@ -482,13 +628,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:60h"
+        "-stale:81h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "dc75932b464a",
-      "age_hours": 59.8
+      "age_hours": 80.8
     },
     {
       "title": "Police: Shots fired into Spartanburg home while woman slept inside",
@@ -505,13 +651,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:60h"
+        "-stale:81h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "1620310a53bf",
-      "age_hours": 60.0
+      "age_hours": 81.0
     },
     {
       "title": "South Carolina to Host Clemson Saturday at 3 P.M.",
@@ -528,13 +674,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:61h"
+        "-stale:82h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "c922c9e2f6c5",
-      "age_hours": 60.8
+      "age_hours": 81.8
     },
     {
       "title": "South Carolina drought: Sunday night rain won't erase deficit as fire risk lingers",
@@ -551,13 +697,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:61h"
+        "-stale:82h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "807883d26421",
-      "age_hours": 61.0
+      "age_hours": 82.0
     },
     {
       "title": "Person fires shots at Darlington County Deputies",
@@ -575,13 +721,13 @@
       "tier": "logged",
       "signals": [
         "-single_family:residence",
-        "-stale:63h"
+        "-stale:84h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "ea3c033e9441",
-      "age_hours": 62.9
+      "age_hours": 83.9
     },
     {
       "title": "East Bay Street reopens after water main break damage: Police",
@@ -601,13 +747,13 @@
         "commercial_structure:police department",
         "water_signals:water main",
         "-stale:reopened",
-        "-stale:63h"
+        "-stale:84h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "21abc40fb91c",
-      "age_hours": 63.4
+      "age_hours": 84.4
     },
     {
       "title": "Police say Upstate man fired 16 rounds during Thanksgiving shooting and standoff",
@@ -625,13 +771,13 @@
       "tier": "logged",
       "signals": [
         "-not_a_loss:arrested",
-        "-stale:64h"
+        "-stale:85h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "ebae66afb884",
-      "age_hours": 63.7
+      "age_hours": 84.7
     },
     {
       "title": "Crews respond to Horry County home fire",
@@ -648,13 +794,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:64h"
+        "-stale:85h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "67f5a1be8bed",
-      "age_hours": 63.9
+      "age_hours": 84.9
     },
     {
       "title": "Deputies exchange gunfire with suspect in Darlington County",
@@ -671,13 +817,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:76h"
+        "-stale:97h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "4475df021f57",
-      "age_hours": 75.7
+      "age_hours": 96.7
     },
     {
       "title": "Black Friday crowds pack Columbiana Centre as shoppers hunt for deals",
@@ -695,13 +841,13 @@
       "tier": "logged",
       "signals": [
         "water_signals:flooded",
-        "-stale:79h"
+        "-stale:100h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "058577925406",
-      "age_hours": 79.3
+      "age_hours": 100.2
     },
     {
       "title": "Colleton County Fire-Rescue Receives Grant",
@@ -718,7 +864,7 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:83h"
+        "-stale:104h"
       ],
       "llm": null,
       "cluster_size": 2,
@@ -730,7 +876,7 @@
         }
       ],
       "id": "dae9bfb156cb",
-      "age_hours": 83.5
+      "age_hours": 104.4
     },
     {
       "title": "Surfside Beach fire captain shares Christmas tree and decoration safety tips",
@@ -747,13 +893,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:86h"
+        "-stale:107h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "6bb72324c0bc",
-      "age_hours": 85.9
+      "age_hours": 106.9
     },
     {
       "title": "Little River fire that damaged several boats under control",
@@ -770,13 +916,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:87h"
+        "-stale:108h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "a33216aed43d",
-      "age_hours": 87.2
+      "age_hours": 108.2
     },
     {
       "title": "BOAT FIRE - LIGHTERKEEPERS WAY At 9:41 a.m., Horry County Fire Rescue was dispatched to a reported boat fire incident in the area of Lightkeepers Way in Little River. This is an active incident, with several boats sustaining fire damage. Boat traffic on the",
@@ -793,7 +939,7 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:87h"
+        "-stale:108h"
       ],
       "llm": null,
       "cluster_size": 2,
@@ -805,7 +951,7 @@
         }
       ],
       "id": "187e747376fb",
-      "age_hours": 87.3
+      "age_hours": 108.3
     },
     {
       "title": "Firefighters respond to blazes in Hampton, Jasper counties",
@@ -822,13 +968,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:88h"
+        "-stale:109h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "0da0fd53d447",
-      "age_hours": 87.8
+      "age_hours": 108.8
     },
     {
       "title": "How do Upstate first responders spend the Thanksgiving holiday?",
@@ -845,13 +991,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:99h"
+        "-stale:120h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "266ca81dc5e4",
-      "age_hours": 99.2
+      "age_hours": 120.2
     },
     {
       "title": "Unattended grill likely caused Columbia duplex fire, Columbia Fire Department says",
@@ -869,13 +1015,13 @@
       "tier": "logged",
       "signals": [
         "-single_family:duplex",
-        "-stale:104h"
+        "-stale:125h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "6ff402a5246a",
-      "age_hours": 104.3
+      "age_hours": 125.3
     },
     {
       "title": "Red Cross, Lowcountry firefighters share holiday cooking safety tips",
@@ -892,13 +1038,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:104h"
+        "-stale:125h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "d7f5c9657480",
-      "age_hours": 104.4
+      "age_hours": 125.4
     },
     {
       "title": "Sumter Highway reopens after crash at Boykin Road in Camden area",
@@ -915,13 +1061,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:106h"
+        "-stale:127h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "e6d1152ea718",
-      "age_hours": 106.1
+      "age_hours": 127.1
     },
     {
       "title": "Bird strike forces American Airlines flight to return to Myrtle Beach - ABC News",
@@ -938,13 +1084,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:107h"
+        "-stale:128h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "1715b4fcc43d",
-      "age_hours": 107.1
+      "age_hours": 128.1
     },
     {
       "title": "Three injured but safe in Bishopville residential fire, fire department says",
@@ -961,13 +1107,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:109h"
+        "-stale:130h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "e4d7e8d4e1c7",
-      "age_hours": 108.6
+      "age_hours": 129.6
     },
     {
       "title": "Police: Thanksgiving gunfire at Upstate apartments sends residents to shelter, suspect into custody",
@@ -986,13 +1132,13 @@
       "signals": [
         "scale:displaced",
         "large_multifamily:apartment complex",
-        "-stale:109h"
+        "-stale:130h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "f989dd500753",
-      "age_hours": 109.2
+      "age_hours": 130.2
     },
     {
       "title": "The Myrtle Beach Fire Department helps to spread safety tips for this Thanksgiving",
@@ -1009,13 +1155,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:110h"
+        "-stale:131h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "0ac58d0ba2a0",
-      "age_hours": 109.7
+      "age_hours": 130.7
     },
     {
       "title": "Flooding returns to Charleston Thursday; free parking available at 99 WestEdge Garage",
@@ -1034,13 +1180,13 @@
       "signals": [
         "water_signals:flooding",
         "-stale:reopening",
-        "-stale:112h"
+        "-stale:133h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "dbc1e52388dc",
-      "age_hours": 111.8
+      "age_hours": 132.7
     },
     {
       "title": "Coroner identifies three people found dead after house fire in Elloree",
@@ -1057,13 +1203,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:122h"
+        "-stale:143h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "e541595b4715",
-      "age_hours": 122.4
+      "age_hours": 143.4
     },
     {
       "title": "Central Berkeley Fire & EMS helps deliver 'healthy baby girl' after responding to call",
@@ -1080,13 +1226,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:128h"
+        "-stale:149h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "b3e1ed6075e2",
-      "age_hours": 127.8
+      "age_hours": 148.8
     },
     {
       "title": "Planning to fry a turkey this Thanksgiving? CFD shares kitchen safety tips",
@@ -1103,13 +1249,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:130h"
+        "-stale:151h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "8c0a513d0f72",
-      "age_hours": 129.6
+      "age_hours": 150.6
     },
     {
       "title": "One reportedly killed in fiery crash involving two tanker trucks in Edgefield County",
@@ -1126,13 +1272,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:133h"
+        "-stale:154h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "6308995da36c",
-      "age_hours": 133.0
+      "age_hours": 154.0
     },
     {
       "title": "Firefighters respond to blazes in Hampton, Jasper counties",
@@ -1149,13 +1295,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:134h"
+        "-stale:155h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "92a496ad1866",
-      "age_hours": 134.0
+      "age_hours": 155.0
     },
     {
       "title": "Fire officials demonstrate dangers of deep-frying a turkey ahead of Thanksgiving",
@@ -1172,13 +1318,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:135h"
+        "-stale:156h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "d3a019628957",
-      "age_hours": 135.2
+      "age_hours": 156.2
     },
     {
       "title": "Flooding affects roads, businesses in Grand Strand",
@@ -1196,13 +1342,13 @@
       "tier": "logged",
       "signals": [
         "water_signals:flooding",
-        "-stale:137h"
+        "-stale:158h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "a2c1ee145ec7",
-      "age_hours": 136.7
+      "age_hours": 157.7
     },
     {
       "title": "Coastal flood threat and risk of excessive rainfall",
@@ -1219,13 +1365,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:137h"
+        "-stale:158h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "2f8322e6f6ff",
-      "age_hours": 137.4
+      "age_hours": 158.4
     },
     {
       "title": "Multiple departments respond to house fire in Upstate",
@@ -1242,13 +1388,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:138h"
+        "-stale:159h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "4025ada2da8d",
-      "age_hours": 137.8
+      "age_hours": 158.7
     },
     {
       "title": "Flooding closes some Charleston roads early Wednesday",
@@ -1267,7 +1413,7 @@
       "signals": [
         "water_signals:flooding",
         "coverage:4_outlets",
-        "-stale:138h"
+        "-stale:159h"
       ],
       "llm": null,
       "cluster_size": 4,
@@ -1289,7 +1435,7 @@
         }
       ],
       "id": "43338af7cb69",
-      "age_hours": 138.0
+      "age_hours": 159.0
     },
     {
       "title": "Coastal storm to bring flooding, gusty winds and rain to Charleston area ahead of Thanksgiving",
@@ -1307,13 +1453,13 @@
       "tier": "logged",
       "signals": [
         "water_signals:flooding",
-        "-stale:139h"
+        "-stale:160h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "bca813dfa5f6",
-      "age_hours": 138.8
+      "age_hours": 159.8
     },
     {
       "title": "South Carolina troopers to increase patrols for Thanksgiving travel",
@@ -1330,7 +1476,7 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:143h"
+        "-stale:164h"
       ],
       "llm": null,
       "cluster_size": 2,
@@ -1342,7 +1488,7 @@
         }
       ],
       "id": "b1a2f8ab9086",
-      "age_hours": 142.6
+      "age_hours": 163.6
     },
     {
       "title": "Sumter County may limit large solar farms, battery storage sites to heavy industrial areas",
@@ -1359,13 +1505,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:145h"
+        "-stale:166h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "88168a33e473",
-      "age_hours": 144.8
+      "age_hours": 165.8
     },
     {
       "title": "Fireflies Holiday Lights offers weeks of holiday fun",
@@ -1382,13 +1528,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:148h"
+        "-stale:169h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "60fd2e69f135",
-      "age_hours": 148.5
+      "age_hours": 169.5
     },
     {
       "title": "James Island\u2019s Westchester community to help shape new flood action plan",
@@ -1406,13 +1552,13 @@
       "tier": "logged",
       "signals": [
         "water_signals:flooding",
-        "-stale:149h"
+        "-stale:170h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "f0c29cec198a",
-      "age_hours": 149.4
+      "age_hours": 170.3
     },
     {
       "title": "SC State University's Department of Public Safety to hold active attacker training",
@@ -1431,13 +1577,13 @@
       "signals": [
         "commercial_structure:university",
         "-not_a_loss:training exercise",
-        "-stale:150h"
+        "-stale:171h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "1885023813b7",
-      "age_hours": 149.6
+      "age_hours": 170.6
     },
     {
       "title": "Two in critical condition after house fire Tuesday evening: NCFD",
@@ -1454,13 +1600,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:152h"
+        "-stale:173h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "95355d5d6e40",
-      "age_hours": 151.6
+      "age_hours": 172.6
     },
     {
       "title": "NCPD launches initiative to prevent gun violence, keep celebrations safe over the holidays",
@@ -1478,13 +1624,13 @@
       "tier": "logged",
       "signals": [
         "commercial_structure:police department",
-        "-stale:152h"
+        "-stale:173h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "611695417c54",
-      "age_hours": 151.8
+      "age_hours": 172.8
     },
     {
       "title": "74-year-old man charged after Elloree house fire kills 3, SLED says",
@@ -1502,13 +1648,13 @@
       "tier": "logged",
       "signals": [
         "-not_a_loss:arrested",
-        "-stale:153h"
+        "-stale:174h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "49c6309c729b",
-      "age_hours": 153.1
+      "age_hours": 174.1
     },
     {
       "title": "2 hospitalized after North Charleston house fire",
@@ -1525,13 +1671,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:153h"
+        "-stale:174h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "52fcf4ba8f29",
-      "age_hours": 153.1
+      "age_hours": 174.1
     },
     {
       "title": "2 arrested in connection with burned body found in Sumter County",
@@ -1549,7 +1695,7 @@
       "tier": "logged",
       "signals": [
         "-not_a_loss:arrested",
-        "-stale:153h"
+        "-stale:174h"
       ],
       "llm": null,
       "cluster_size": 2,
@@ -1561,7 +1707,7 @@
         }
       ],
       "id": "757ece5b4cec",
-      "age_hours": 153.4
+      "age_hours": 174.4
     },
     {
       "title": "Fire damages Upstate scrap yard",
@@ -1578,13 +1724,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:154h"
+        "-stale:175h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "4202dc81f310",
-      "age_hours": 154.0
+      "age_hours": 175.0
     },
     {
       "title": "Crews responding to scrapyard fire in Anderson Co.",
@@ -1601,13 +1747,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:156h"
+        "-stale:177h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "b7fbc4e599f5",
-      "age_hours": 155.7
+      "age_hours": 176.7
     },
     {
       "title": "Summerville man allegedly set fire to own house: SLED",
@@ -1625,7 +1771,7 @@
       "tier": "logged",
       "signals": [
         "-not_a_loss:arrested",
-        "-stale:157h"
+        "-stale:178h"
       ],
       "llm": null,
       "cluster_size": 2,
@@ -1637,7 +1783,7 @@
         }
       ],
       "id": "f4d31d045adf",
-      "age_hours": 156.9
+      "age_hours": 177.9
     },
     {
       "title": "TRAFFIC ADVISORY - HIGHWAY 17 BYPASS Please avoid the area of Highway 17 Bypass and Pine Island Road in Myrtle Beach, as lanes of traffic are currently blocked due to response to a two-vehicle crash incident involving a commercial vehicle. Two peo",
@@ -1654,13 +1800,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:158h"
+        "-stale:179h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "b00d0e0d2fd2",
-      "age_hours": 157.6
+      "age_hours": 178.6
     },
     {
       "title": "Cell phone tower in Myrtle Beach nearly collapses: What we know",
@@ -1677,13 +1823,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:162h"
+        "-stale:183h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "d2fad89926aa",
-      "age_hours": 161.5
+      "age_hours": 182.5
     },
     {
       "title": "South Carolina Department of Public Safety increases enforcement ahead of Thanksgiving travel",
@@ -1700,13 +1846,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:171h"
+        "-stale:192h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "e6359b1f1d34",
-      "age_hours": 171.1
+      "age_hours": 192.1
     },
     {
       "title": "'Rest in peace, Lieutenant Eastham': Georgetown County Fire & EMS mourns former Lieutenant",
@@ -1723,13 +1869,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:172h"
+        "-stale:193h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "0a6a40b6ef35",
-      "age_hours": 171.9
+      "age_hours": 192.9
     },
     {
       "title": "Spartanburg water officials investigate outage caused by power blip",
@@ -1747,13 +1893,13 @@
       "tier": "logged",
       "signals": [
         "scale:major damage",
-        "-stale:174h"
+        "-stale:195h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "5d45c7c00a86",
-      "age_hours": 174.5
+      "age_hours": 195.5
     },
     {
       "title": "City of Walterboro says water line improvements coming to Forest Hills",
@@ -1771,13 +1917,13 @@
       "tier": "logged",
       "signals": [
         "water_signals:water main",
-        "-stale:175h"
+        "-stale:196h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "ea447407e0f1",
-      "age_hours": 175.2
+      "age_hours": 196.2
     },
     {
       "title": "Spartanburg Water CEO addresses rumors, cause of water line damage at special meeting",
@@ -1794,7 +1940,7 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:176h"
+        "-stale:197h"
       ],
       "llm": null,
       "cluster_size": 2,
@@ -1806,7 +1952,7 @@
         }
       ],
       "id": "36e06c700f07",
-      "age_hours": 176.0
+      "age_hours": 197.0
     },
     {
       "title": "North Augusta neighbors push for new animal shelter with new petition",
@@ -1823,13 +1969,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:181h"
+        "-stale:202h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "e2600b6421c0",
-      "age_hours": 181.5
+      "age_hours": 202.5
     },
     {
       "title": "Man jailed after domestic dispute-turned-shooting in Darlington County, sheriff says",
@@ -1846,13 +1992,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:182h"
+        "-stale:203h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "886d3f49b9be",
-      "age_hours": 181.9
+      "age_hours": 202.9
     },
     {
       "title": "Sunday crash on Main Road left several injured, fire chief says",
@@ -1870,13 +2016,13 @@
       "tier": "logged",
       "signals": [
         "commercial_structure:school",
-        "-stale:187h"
+        "-stale:208h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "8ef13ecbfb94",
-      "age_hours": 186.6
+      "age_hours": 207.6
     },
     {
       "title": "18-year-old charged after shots fired at Boiling Springs Walmart",
@@ -1893,13 +2039,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:196h"
+        "-stale:217h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "33a249a8c41f",
-      "age_hours": 195.8
+      "age_hours": 216.8
     },
     {
       "title": "Power surge caused damage in Spartanburg water system, Clemson professor explain",
@@ -1916,13 +2062,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:200h"
+        "-stale:221h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "c4366cc04ac2",
-      "age_hours": 199.8
+      "age_hours": 220.8
     },
     {
       "title": "Deputies working to identify second vehicle in shooting outside Boiling Springs Walmart",
@@ -1939,13 +2085,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:202h"
+        "-stale:223h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "9aa33fc67e4a",
-      "age_hours": 201.9
+      "age_hours": 222.9
     },
     {
       "title": "Police: Driver fights SC trooper, tries to grab gun during Spartanburg traffic stop",
@@ -1962,7 +2108,7 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:206h"
+        "-stale:227h"
       ],
       "llm": null,
       "cluster_size": 2,
@@ -1974,7 +2120,7 @@
         }
       ],
       "id": "d7db88570de1",
-      "age_hours": 206.2
+      "age_hours": 227.1
     },
     {
       "title": "Deputies: Community reports of mailbox damage lead to 17 charges for Upstate man",
@@ -1991,107 +2137,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:218h"
+        "-stale:239h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "8aac33779a59",
-      "age_hours": 218.2
-    },
-    {
-      "title": "Charleston's West Ashley Circle to Add Restaurants, Shops",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeG4yLWJHUGFKd185ZW9lV0VmZmNVelE3dXhRZ2UwdnVUcjkxNG01dm5sdmhoZW5Mb09VbVl4TnNBZk1DZGZtQ2dlRXoxQjNRS1FaajNHS0dPdUZhS0UzRnpBTUkyaVVRX0xuMVhvVC04MXFibklXcWMyazlud2lZWTZOd0NzUUpsS01ITTNQRUlZbDlPUEZ2MEZpaU11N2wxQTYwak5xb1d5Vms?oc=5",
-      "source": "Wisevoter",
-      "source_type": "google_news",
-      "published": "2026-11-22T01:23:58+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeG4yLWJHUGFKd185ZW9lV0VmZmNVelE3dXhRZ2UwdnVUcjkxNG01dm5sdmhoZW5Mb09VbVl4TnNBZk1DZGZtQ2dlRXoxQjNRS1FaajNHS0dPdUZhS0UzRnpBTUkyaVVRX0xuMVhvVC04MXFibklXcWMyazlud2lZWTZOd0NzUUpsS01ITTNQRUlZbDlPUEZ2MEZpaU11N2wxQTYwak5xb1d5Vms?oc=5\" target=\"_blank\">Charleston's West Ashley Circle to Add Restaurants, Shops</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Wisevoter</font>",
-      "category": "fire",
-      "place": "West Ashley",
-      "county": "Charleston",
-      "query": "\"commercial\" \"fire\"",
-      "first_seen": "2026-11-22T10:17:03.248162+00:00",
-      "score": 0.0,
-      "tier": "logged",
-      "signals": [
-        "-stale:221h"
-      ],
-      "llm": null,
-      "cluster_size": 1,
-      "related": [],
-      "id": "3f89514cda70",
-      "age_hours": 221.2
-    },
-    {
-      "title": "Roads closed after reports of damaged cell phone tower in Myrtle Beach",
-      "url": "https://www.wmbfnews.com/2026/11/21/roads-closed-after-reports-damaged-cell-phone-tower-myrtle-beach/",
-      "source": "WMBF News",
-      "source_type": "outlet",
-      "published": "2026-11-21T17:47:48+00:00",
-      "summary": "Roads are closed after reports of a damaged cell phone tower in Myrtle Beach on Saturday.",
-      "category": "fire",
-      "place": "Myrtle Beach",
-      "county": "Horry",
-      "query": "outlet:WMBF News",
-      "first_seen": "2026-11-21T22:08:09.892295+00:00",
-      "score": 0.0,
-      "tier": "logged",
-      "signals": [
-        "-stale:229h"
-      ],
-      "llm": null,
-      "cluster_size": 1,
-      "related": [],
-      "id": "74ea95f83d04",
-      "age_hours": 228.8
-    },
-    {
-      "title": "Deputies: Man charged after damaging several mailboxes in Six Mile",
-      "url": "https://www.foxcarolina.com/2026/11/21/deputies-man-charged-after-damaging-several-mailboxes-six-mile/",
-      "source": "FOX Carolina",
-      "source_type": "outlet",
-      "published": "2026-11-21T14:15:12+00:00",
-      "summary": "Pickens County deputies have arrested a man on 17 charges after surveillance video linked him to damaged mailboxes across Six Mile.",
-      "category": "fire",
-      "place": "Pickens",
-      "county": "Pickens",
-      "query": "outlet:FOX Carolina",
-      "first_seen": "2026-11-21T16:57:21.658279+00:00",
-      "score": 0.0,
-      "tier": "logged",
-      "signals": [
-        "-not_a_loss:arrested",
-        "-stale:232h"
-      ],
-      "llm": null,
-      "cluster_size": 1,
-      "related": [],
-      "id": "289d58f6fb45",
-      "age_hours": 232.4
-    },
-    {
-      "title": "FIRST ALERT WEATHER DAY: Periods of Heavy Rain and Strong Winds Across Lowcountry Today",
-      "url": "https://www.live5news.com/2026/11/21/first-alert-weather-day-heavy-rainfall-isolated-urban-flooding-risk-saturday/",
-      "source": "WCSC Live 5 News",
-      "source_type": "outlet",
-      "published": "2026-11-21T10:34:35+00:00",
-      "summary": "A First Alert Weather Day is now in effect on Saturday due to a growing risk of localized flooding and hazardous marine conditions.",
-      "category": "water",
-      "place": "",
-      "county": "",
-      "query": "outlet:WCSC Live 5 News",
-      "first_seen": "2026-11-21T16:57:20.391192+00:00",
-      "score": 0.0,
-      "tier": "logged",
-      "signals": [
-        "water_signals:flooding",
-        "-stale:236h"
-      ],
-      "llm": null,
-      "cluster_size": 1,
-      "related": [],
-      "id": "3c133ff30855",
-      "age_hours": 236.1
+      "age_hours": 239.2
     }
   ]
 }
