@@ -4398,5 +4398,131 @@
     "related": [],
     "id": "4930bc3f888f",
     "age_hours": 0.4
+  },
+  {
+    "title": "Flood Warning issued December 16 at 11:09AM EST until December 19 at 1:36AM EST by NWS Columbia SC",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aaa89e1372fc3838fc7717d923ac31cf996d02de.002.1",
+    "source": "National Weather Service",
+    "source_type": "nws",
+    "published": "2026-12-16T11:09:00-05:00",
+    "summary": "...The Flood Warning continues for the following rivers in South\nCarolina...\n\nCongaree River At Congaree NP Near Gadsden affecting Richland and\nCalhoun Counties.\n\nCongaree River At Carolina Eastman affecting Richland, Calhoun and\nLexington Counties.\n\n* WHAT...Moderate flooding is occurring and moderate flooding is\nforecast.\n\n* WHERE...Congaree River at Carolina Eastman.\n\n* WHEN...Until late Friday night.\n\n* IMPACTS...At 115.0 feet, Flooding occurs in low lying areas of the\nCongaree National Park. At 119.0 feet, Extensive flooding occurs in\nthe Congaree National Park. Some area farmland is floo",
+    "category": "water",
+    "place": "Calhoun, SC",
+    "county": "Lexington",
+    "query": "nws:alerts",
+    "first_seen": "2026-12-16T20:26:06.458331+00:00",
+    "score": 22.0,
+    "tier": "logged",
+    "signals": [
+      "water_signals:flooding",
+      "coverage:3_outlets",
+      "nws:capped"
+    ],
+    "llm": null,
+    "cluster_size": 3,
+    "related": [
+      {
+        "title": "Flood Warning issued December 16 at 11:09AM EST until December 19 at 10:00PM EST by NWS Columbia SC",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aaa89e1372fc3838fc7717d923ac31cf996d02de.001.1",
+        "source": "National Weather Service"
+      },
+      {
+        "title": "Flood Warning issued December 16 at 2:03PM EST by NWS Charleston SC",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1b3687bed2d5bf3f74a5160face61f6499d676ba.001.1",
+        "source": "National Weather Service"
+      }
+    ],
+    "id": "74a6046b6dc7",
+    "age_hours": 4.3
+  },
+  {
+    "title": "6 homes evacuated after reported gas leak in Goose Creek",
+    "url": "https://www.counton2.com/news/local-news/6-homes-evacuated-after-reported-gas-leak-in-goose-creek/",
+    "source": "WCBD News 2",
+    "source_type": "outlet",
+    "published": "2026-12-16T15:42:09+00:00",
+    "summary": "GOOSE CREEK, S.C. (WCBD) - The Goose Creek Fire Department responded to a gas leak on Jennie Street, according to officials. Fire officials said a contractor struck a gas line, leading to six homes being evacuated as a precaution. GCFD crews are working alongside utility personnel to address the issue and to ensure the safety [...]",
+    "category": "fire",
+    "place": "Goose Creek",
+    "county": "Berkeley",
+    "query": "outlet:WCBD News 2",
+    "first_seen": "2026-12-16T20:25:42.699725+00:00",
+    "score": 12.0,
+    "tier": "logged",
+    "signals": [
+      "scale:evacuated"
+    ],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "02e5570b0daf",
+    "age_hours": 4.7
+  },
+  {
+    "title": "Myrtle Beach State Park fishing pier closed until further notice due to heavy surf damage",
+    "url": "https://www.wbtw.com/news/grand-strand/myrtle-beach/myrtle-beach-state-park-fishing-pier-closed-until-further-notice-due-to-heavy-surf-damage/",
+    "source": "WBTW News 13",
+    "source_type": "outlet",
+    "published": "2026-12-16T15:06:07+00:00",
+    "summary": "MYRTLE BEACH, S.C. (WBTW) -- The fishing pier at Myrtle Beach State Park is closed until further notice after sustaining damage caused by heavy surf, according to an advisory posted on the South Carolina State Parks Website. Officials did not specify the extent of the damage or provide a timeline for when the pier could [...]",
+    "category": "fire",
+    "place": "Myrtle Beach",
+    "county": "Horry",
+    "query": "outlet:WBTW News 13",
+    "first_seen": "2026-12-16T20:25:45.330191+00:00",
+    "score": 12.0,
+    "tier": "logged",
+    "signals": [
+      "scale:closed until further notice"
+    ],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "256a5019a464",
+    "age_hours": 5.3
+  },
+  {
+    "title": "Fire destroys Bluffton-area home, displacing 7 and killing 3 dogs",
+    "url": "https://www.live5news.com/2026/12/16/fire-destroys-bluffton-area-home-displacing-7-killing-3-dogs/",
+    "source": "WCSC Live 5 News",
+    "source_type": "outlet",
+    "published": "2026-12-16T16:10:45+00:00",
+    "summary": "A fire destroyed a home and several vehicles in the Pritchardville area of Bluffton early Tuesday, leaving three adults and four children without a home.",
+    "category": "fire",
+    "place": "Bluffton",
+    "county": "Beaufort",
+    "query": "outlet:WCSC Live 5 News",
+    "first_seen": "2026-12-16T20:25:42.251292+00:00",
+    "score": 0.0,
+    "tier": "logged",
+    "signals": [],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "b0e28581a490",
+    "age_hours": 4.3
+  },
+  {
+    "title": "Goose Creek is 1st in region to move to new firefighter schedule that\u2019ll increase recovery time",
+    "url": "https://www.postandcourier.com/news/goose-creek-sc-fire-department-new-schedule-hours/article_5382d19c-e900-4cf1-a3d7-7912989e44e4.html",
+    "source": "Post and Courier",
+    "source_type": "outlet",
+    "published": "2026-12-16T10:00:00+00:00",
+    "summary": "Goose Creek paramedics already rotate among four shift teams. Now, the city\u2019s firefighters will get the same schedule, giving them more time to recover between shifts.",
+    "category": "fire",
+    "place": "Goose Creek",
+    "county": "Berkeley",
+    "query": "outlet:Post and Courier",
+    "first_seen": "2026-12-16T20:25:43.155958+00:00",
+    "score": 0.0,
+    "tier": "logged",
+    "signals": [
+      "-stale:10h"
+    ],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "14100d79302a",
+    "age_hours": 10.4
   }
 ]
