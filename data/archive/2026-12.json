@@ -4675,5 +4675,50 @@
     ],
     "id": "1bd9090b4bb8",
     "age_hours": 7.8
+  },
+  {
+    "title": "Flood Warning issued December 17 at 9:50AM EST by NWS Charleston SC",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.db963df79627acf9b862332c51353b7866177a12.001.1",
+    "source": "National Weather Service",
+    "source_type": "nws",
+    "published": "2026-12-17T09:50:00-05:00",
+    "summary": "* WHAT...Minor flooding is forecast.\n\n* WHERE...Santee River near Jamestown.\n\n* WHEN...From this afternoon until further notice.\n\n* IMPACTS...At 12.0 feet, several dirt logging roads are impassable.\n\n* ADDITIONAL DETAILS...\n- At 930 AM EST Thursday, the stage was 9.5 feet.\n- Forecast...The river is expected to rise above flood stage late\nthis afternoon and continue rising to 12.5 feet Monday evening.\nAdditional rises are possible thereafter.\n- Flood stage is 10.0 feet.",
+    "category": "water",
+    "place": "Berkeley, SC",
+    "county": "Charleston",
+    "query": "nws:alerts",
+    "first_seen": "2026-12-17T14:59:36.472905+00:00",
+    "score": 14.0,
+    "tier": "logged",
+    "signals": [
+      "water_signals:flooding",
+      "nws:capped"
+    ],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "5d9aabed86c5",
+    "age_hours": 0.2
+  },
+  {
+    "title": "Horry County Fire Rescue's Substance Use Response Team installs overdose kits across Grand Strand",
+    "url": "https://www.wbtw.com/news/grand-strand/horry-county/horry-county-fire-rescues-substance-use-response-team-installs-overdose-kits-across-grand-strand/",
+    "source": "WBTW News 13",
+    "source_type": "outlet",
+    "published": "2026-12-17T13:50:01+00:00",
+    "summary": "HORRY COUNTY, S.C. (WBTW) -- The Horry County Fire Rescue Substance Use Response Team has installed overdose kits across the Grand Strand, the department said Thursday on social media. Formerly the Harm Reduction Program, HCFR renamed it the Substance Use Response Team to \"more succinctly match their mission and efforts.\" \"The Harm Reduction Program came [...]",
+    "category": "fire",
+    "place": "",
+    "county": "Horry",
+    "query": "outlet:WBTW News 13",
+    "first_seen": "2026-12-17T14:59:13.860926+00:00",
+    "score": 0.0,
+    "tier": "logged",
+    "signals": [],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "eec482f275de",
+    "age_hours": 1.2
   }
 ]
