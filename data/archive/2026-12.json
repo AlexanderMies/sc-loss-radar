@@ -5077,5 +5077,81 @@
     "related": [],
     "id": "b14c5cd5023e",
     "age_hours": 3.0
+  },
+  {
+    "title": "Flood Warning issued December 19 at 8:10PM EST by NWS Charleston SC",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.275a5c8bb2dffebda8a1d8d9b05882bb224a1b4e.001.1",
+    "source": "National Weather Service",
+    "source_type": "nws",
+    "published": "2026-12-19T20:10:00-05:00",
+    "summary": "* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Santee River near Jamestown.\n\n* WHEN...Until further notice.\n\n* IMPACTS...At 12.0 feet, several dirt logging roads are impassable.\n\n* ADDITIONAL DETAILS...\n- At 730 PM EST Saturday, the stage was 12.4 feet.\n- Forecast...The river is expected to remain nearly steady into\nnext week.\n- Flood stage is 10.0 feet.",
+    "category": "water",
+    "place": "Berkeley, SC",
+    "county": "Charleston",
+    "query": "nws:alerts",
+    "first_seen": "2026-12-20T01:26:51.512593+00:00",
+    "score": 14.0,
+    "tier": "logged",
+    "signals": [
+      "water_signals:flooding",
+      "nws:capped"
+    ],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "bb9f525b74ad",
+    "age_hours": 0.3
+  },
+  {
+    "title": "Two people displaced after fire breaks out at Vestry Drive home in West Ashley: Officials",
+    "url": "https://www.counton2.com/news/local-news/charleston-county-news/two-people-displaced-after-fire-breaks-out-at-vestry-drive-home-in-west-ashley-officials/",
+    "source": "WCBD News 2",
+    "source_type": "outlet",
+    "published": "2026-12-19T20:22:10+00:00",
+    "summary": "CHARLESTON, S.C. (WCBD) - A fire damaged a home on Vestry Drive in West Ashley on Saturday afternoon, according to the Charleston Fire Department. Multiple fire agencies were dispatched shortly after noon on Saturday due to reports of a residential structure fire on Vestry Drive. Emergency crews arrived quickly to find fire coming from a [...]",
+    "category": "fire",
+    "place": "West Ashley",
+    "county": "Charleston",
+    "query": "outlet:WCBD News 2",
+    "first_seen": "2026-12-20T01:26:29.106065+00:00",
+    "score": 12.0,
+    "tier": "logged",
+    "signals": [
+      "scale:displaced"
+    ],
+    "llm": null,
+    "cluster_size": 2,
+    "related": [
+      {
+        "title": "Two people displaced after fire breaks out at Vestry Drive home in West Ashley: Officials",
+        "url": "https://www.counton2.com/news/two-people-displaced-after-fire-breaks-out-at-vestry-drive-home-in-west-ashley-officials/",
+        "source": "WCBD News 2"
+      }
+    ],
+    "id": "a656cd89ef06",
+    "age_hours": 5.1
+  },
+  {
+    "title": "Nancy Mace announces $126M in S.C. water infrastructure authorizations",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR3lXMEVxS3VyTDIxdXd3TXdYUjJuUUpmNHJzdGlQWEl6eFlQOXNjTmJ5c0NoVlhEX24wWTM3dnpkb2NZS0owRm9XSE9OQW9aVzBWbEVNM1FBQzZsUHRMT3B4Qi03NnFKaENMb1FZOG1Mb2tYUzZ3WlRLMFdfUG42dWRiM2ZpNmd2T1c5cl9ZWkpXeHM0MzVGZFRTN2cycVRoTFoyT3lZcGg?oc=5",
+    "source": "WCIV",
+    "source_type": "google_news",
+    "published": "2026-12-18T18:59:07+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR3lXMEVxS3VyTDIxdXd3TXdYUjJuUUpmNHJzdGlQWEl6eFlQOXNjTmJ5c0NoVlhEX24wWTM3dnpkb2NZS0owRm9XSE9OQW9aVzBWbEVNM1FBQzZsUHRMT3B4Qi03NnFKaENMb1FZOG1Mb2tYUzZ3WlRLMFdfUG42dWRiM2ZpNmd2T1c5cl9ZWkpXeHM0MzVGZFRTN2cycVRoTFoyT3lZcGg?oc=5\" target=\"_blank\">Nancy Mace announces $126M in S.C. water infrastructure authorizations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WCIV</font>",
+    "category": "fire",
+    "place": "",
+    "county": "",
+    "query": "\"commercial\" \"fire\"",
+    "first_seen": "2026-12-20T01:25:51.017622+00:00",
+    "score": 0.0,
+    "tier": "logged",
+    "signals": [
+      "-stale:30h"
+    ],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "92b758ceef7b",
+    "age_hours": 30.5
   }
 ]
