@@ -5501,5 +5501,53 @@
     "related": [],
     "id": "a8f7c191e582",
     "age_hours": 7.7
+  },
+  {
+    "title": "Tracking Severe Weather Wednesday",
+    "url": "https://www.wyff4.com/article/south-carolina-strong-storms-wednesday-1797892026/74764230",
+    "source": "WYFF News 4",
+    "source_type": "outlet",
+    "published": "2026-12-22T11:22:00+00:00",
+    "summary": "<p>Heavy rain, flooding, and strong winds possible tomorrow in the Upstate </p>",
+    "category": "water",
+    "place": "",
+    "county": "",
+    "query": "outlet:WYFF News 4",
+    "first_seen": "2026-12-22T11:49:07.113303+00:00",
+    "score": 14.0,
+    "tier": "logged",
+    "signals": [
+      "water_signals:flooding"
+    ],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "0a86b962c8f1",
+    "age_hours": 0.5
+  },
+  {
+    "title": "Flood Warning issued December 22 at 12:07AM EST by NWS Charleston SC",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5763e1283e930c1b28c4638b4ef09e3ea17298c3.001.1",
+    "source": "National Weather Service",
+    "source_type": "nws",
+    "published": "2026-12-22T00:07:00-05:00",
+    "summary": "* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Santee River near Jamestown.\n\n* WHEN...Until further notice.\n\n* IMPACTS...At 12.0 feet, several dirt logging roads are impassable.\n\n* ADDITIONAL DETAILS...\n- At 1130 PM EST Monday, the stage was 12.8 feet.\n- Forecast...The river is expected to slowly fall over the next\nseveral days.\n- Flood stage is 10.0 feet.",
+    "category": "water",
+    "place": "Berkeley, SC",
+    "county": "Charleston",
+    "query": "nws:alerts",
+    "first_seen": "2026-12-22T11:49:30.197780+00:00",
+    "score": 12.9,
+    "tier": "logged",
+    "signals": [
+      "water_signals:flooding",
+      "nws:capped",
+      "-stale:7h"
+    ],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "75fb5300ec51",
+    "age_hours": 6.7
   }
 ]
