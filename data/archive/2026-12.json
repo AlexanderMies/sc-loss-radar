@@ -5912,5 +5912,123 @@
     "related": [],
     "id": "91f192a05e59",
     "age_hours": 1.1
+  },
+  {
+    "title": "Flooding, downed trees reported in Upstate",
+    "url": "https://www.foxcarolina.com/2026/12/23/flooding-downed-trees-reported-upstate/",
+    "source": "FOX Carolina",
+    "source_type": "outlet",
+    "published": "2026-12-23T17:24:02+00:00",
+    "summary": "Flooding and storm damage has been reported as a result of inclement weather on Wednesday.",
+    "category": "water",
+    "place": "",
+    "county": "",
+    "query": "outlet:FOX Carolina",
+    "first_seen": "2026-12-23T19:31:06.120139+00:00",
+    "score": 14.0,
+    "tier": "logged",
+    "signals": [
+      "water_signals:flooding"
+    ],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "8b3448859941",
+    "age_hours": 2.1
+  },
+  {
+    "title": "Flood Warning issued December 23 at 11:18AM EST until December 28 at 1:00AM EST by NWS Columbia SC",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.952350beb2b4fc768c5ff01fa0c2c2531545ef11.001.1",
+    "source": "National Weather Service",
+    "source_type": "nws",
+    "published": "2026-12-23T11:18:00-05:00",
+    "summary": "...The National Weather Service in Columbia has issued a Flood\nWarning for the following rivers in South Carolina...\n\nCongaree River At Carolina Eastman affecting Calhoun, Richland and\nLexington Counties.\n\nCongaree River At Congaree NP Near Gadsden affecting Calhoun and\nRichland Counties.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Congaree River at Carolina Eastman.\n\n* WHEN...From Thursday evening to late Sunday night.\n\n* IMPACTS...At 115.0 feet, Flooding occurs in low lying areas of the\nCongaree National Park. At 119.0 feet, Extensive flooding occurs in\nthe Congaree National Park. Some ",
+    "category": "water",
+    "place": "Calhoun, SC",
+    "county": "Lexington",
+    "query": "nws:alerts",
+    "first_seen": "2026-12-23T19:31:37.682917+00:00",
+    "score": 14.0,
+    "tier": "logged",
+    "signals": [
+      "water_signals:flooding",
+      "nws:capped"
+    ],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "3d5a0170891e",
+    "age_hours": 3.2
+  },
+  {
+    "title": "Heavy rain during holiday travel: What to do if you encounter flooded roads",
+    "url": "https://www.wltx.com/article/weather/weather-impact/what-to-do-if-you-encounter-flooded-roads/101-e42577f9-d418-4c18-9ffb-d6e8bb35139c",
+    "source": "WLTX News 19",
+    "source_type": "outlet",
+    "published": "2026-12-23T15:24:27+00:00",
+    "summary": "The South Carolina Highway Patrol is urging drivers to avoid standing water and obey road barricades.",
+    "category": "water",
+    "place": "",
+    "county": "",
+    "query": "outlet:WLTX News 19",
+    "first_seen": "2026-12-23T19:30:44.482701+00:00",
+    "score": 14.0,
+    "tier": "logged",
+    "signals": [
+      "water_signals:flooded"
+    ],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "0335e33713c9",
+    "age_hours": 4.1
+  },
+  {
+    "title": "All lanes back open after vehicle fire shuts down I-85 in Cherokee Co.",
+    "url": "https://www.foxcarolina.com/2026/12/23/live-vehicle-fire-shuts-down-all-lanes-i-85n-cherokee-co/",
+    "source": "FOX Carolina",
+    "source_type": "outlet",
+    "published": "2026-12-23T13:30:58+00:00",
+    "summary": "The South Carolina Department of Transportation said a vehicle on fire has shut down all lanes on I-85 in Blacksburg on Wednesday.",
+    "category": "fire",
+    "place": "",
+    "county": "",
+    "query": "outlet:FOX Carolina",
+    "first_seen": "2026-12-23T19:31:06.120204+00:00",
+    "score": 0.0,
+    "tier": "logged",
+    "signals": [
+      "-not_a_loss:vehicle fire",
+      "-stale:6h"
+    ],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "f4f12f9d16cc",
+    "age_hours": 6.0
+  },
+  {
+    "title": "Vehicle fire blocks all lanes on I-85 North",
+    "url": "https://www.wspa.com/news/local-news/vehicle-fire-blocks-all-lanes-on-i-85-north/",
+    "source": "WSPA 7News",
+    "source_type": "outlet",
+    "published": "2026-12-23T13:21:40+00:00",
+    "summary": "CHEROKEE COUNTY, S.C. (WSPA) \u2013 All northbound lanes of Interstate 85 are blocked near mile marker 99 due to a vehicle fire. According to the SC Department of Transportation, the vehicle fire was reported on I-85 North at mile marker 99, causing a three-mile backup. All northbound lanes are currently blocked as a result of [...]",
+    "category": "fire",
+    "place": "",
+    "county": "Cherokee",
+    "query": "outlet:WSPA 7News",
+    "first_seen": "2026-12-23T19:31:05.765643+00:00",
+    "score": 0.0,
+    "tier": "logged",
+    "signals": [
+      "-not_a_loss:vehicle fire",
+      "-stale:6h"
+    ],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "ae44217c3880",
+    "age_hours": 6.2
   }
 ]
