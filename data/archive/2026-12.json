@@ -6586,5 +6586,53 @@
     "related": [],
     "id": "56f8c51f8f6b",
     "age_hours": 4.4
+  },
+  {
+    "title": "Several displaced after apartment fire, Florence County Fire Rescue says",
+    "url": "https://www.wbtw.com/news/pee-dee/florence-county/several-displaced-after-apartment-fire-florence-county-fire-rescue-says/",
+    "source": "WBTW News 13",
+    "source_type": "outlet",
+    "published": "2026-12-26T15:34:04+00:00",
+    "summary": "FLORENCE COUNTY, S.C. (WBTW)-- Several people were displaced after an apartment fire, Florence County Fire Rescue says. At around 4:20 a.m. on Saturday, firefighters responded to an apartment fire on the 3100 block of South Cashua Drive. When they arrived, they found a two-story apartment complex showing heavy smoke from the second floor. Firefighters immediately [...]",
+    "category": "fire",
+    "place": "Florence",
+    "county": "Florence",
+    "query": "outlet:WBTW News 13",
+    "first_seen": "2026-12-26T16:40:16.560426+00:00",
+    "score": 22.0,
+    "tier": "logged",
+    "signals": [
+      "scale:displaced",
+      "large_multifamily:apartment complex"
+    ],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "dce10d7d930e",
+    "age_hours": 1.1
+  },
+  {
+    "title": "Flood Warning issued December 26 at 9:26AM EST by NWS Wilmington NC",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4f0690a6cbc35bc074209f6e2e96ddd70134c229.001.1",
+    "source": "National Weather Service",
+    "source_type": "nws",
+    "published": "2026-12-26T09:26:00-05:00",
+    "summary": "...The National Weather Service in Wilmington has issued a Flood\nWarning for the following rivers in South Carolina...\n\nGreat Pee Dee River At Pee Dee affecting Florence and Marion\nCounties.\n\nAdditional information is available at water.noaa.gov/wfo/ilm .\n\nThe next statement will be issued this evening at 930 PM EST.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Great Pee Dee River at Pee Dee.\n\n* WHEN...From this evening until further notice.\n\n* IMPACTS...At 20.0 feet, Flood waters will affect swamplands and\nlogging interests. Flood waters will affect timberland as far\ndownstream as Yauhann",
+    "category": "water",
+    "place": "Florence, SC",
+    "county": "Florence",
+    "query": "nws:alerts",
+    "first_seen": "2026-12-26T16:40:37.067275+00:00",
+    "score": 14.0,
+    "tier": "logged",
+    "signals": [
+      "water_signals:flooding",
+      "nws:capped"
+    ],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "407adb16807d",
+    "age_hours": 2.2
   }
 ]
