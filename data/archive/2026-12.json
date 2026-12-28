@@ -6980,5 +6980,53 @@
     ],
     "id": "1a7e8bec7b87",
     "age_hours": 28.8
+  },
+  {
+    "title": "Flood Warning issued December 27 at 9:28PM EST by NWS Wilmington NC",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bda41036cce157288d04e5954fbb86cf4ffe5ddd.002.1",
+    "source": "National Weather Service",
+    "source_type": "nws",
+    "published": "2026-12-27T21:28:00-05:00",
+    "summary": "...The Flood Warning is extended for the following rivers in North\nCarolina...\n\nNortheast Cape Fear River Near Burgaw affecting Pender County.\n\n...The Flood Warning continues for the following rivers in North\nCarolina...South Carolina...\n\nLumber River Near Lumberton affecting Robeson County.\n\nGreat Pee Dee River At Pee Dee affecting Florence and Marion\nCounties.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Great Pee Dee River at Pee Dee.\n\n* WHEN...Until further notice.\n\n* IMPACTS...At 20.0 feet, Flood waters will affect swamplands and\nlogging interests. Floo",
+    "category": "water",
+    "place": "Florence, SC",
+    "county": "Florence",
+    "query": "nws:alerts",
+    "first_seen": "2026-12-28T10:23:07.107675+00:00",
+    "score": 11.1,
+    "tier": "logged",
+    "signals": [
+      "water_signals:flooding",
+      "nws:capped",
+      "-stale:8h"
+    ],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "d91895ab34e1",
+    "age_hours": 7.9
+  },
+  {
+    "title": "62-year-old woman with leg pain at apartment, Anderson SC",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaHMyNTFFX0wybjBLd0tnZ1FJNHdKVXVwRU5CTEMteXRYemFqQVZFeUNZZURPS0VBazQtcWlvSkhLcEtIUWRZWko1YjZTVUVKM1hlQjUxWVUtWjZ3bkVWSThMOVFKMmFDczkzUVV4aFRYRkdkMjF5TkgzSmh6TkdoNHM2T0kwWHdWTGtxVGdLWnhSZDF3Vi1PYVBoOVlVOGVwaUFHblhhSjJtYzRodEFiWjduUEw?oc=5",
+    "source": "NewsBreak: Local News & Alerts",
+    "source_type": "google_news",
+    "published": "2026-12-28T00:53:22+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPaHMyNTFFX0wybjBLd0tnZ1FJNHdKVXVwRU5CTEMteXRYemFqQVZFeUNZZURPS0VBazQtcWlvSkhLcEtIUWRZWko1YjZTVUVKM1hlQjUxWVUtWjZ3bkVWSThMOVFKMmFDczkzUVV4aFRYRkdkMjF5TkgzSmh6TkdoNHM2T0kwWHdWTGtxVGdLWnhSZDF3Vi1PYVBoOVlVOGVwaUFHblhhSjJtYzRodEFiWjduUEw?oc=5\" target=\"_blank\">62-year-old woman with leg pain at apartment, Anderson SC</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NewsBreak: Local News & Alerts</font>",
+    "category": "fire",
+    "place": "Anderson",
+    "county": "Anderson",
+    "query": "\"commercial\" \"fire\"",
+    "first_seen": "2026-12-28T10:22:05.364045+00:00",
+    "score": 0.0,
+    "tier": "logged",
+    "signals": [
+      "-stale:9h"
+    ],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "7ce8b20de68f",
+    "age_hours": 9.5
   }
 ]
