@@ -7415,5 +7415,82 @@
     "related": [],
     "id": "3ca87e69010c",
     "age_hours": 6.4
+  },
+  {
+    "title": "Flood Warning issued December 28 at 11:42PM EST until December 31 at 7:00PM EST by NWS Columbia SC",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.146ed380a89e6bfcf2540c44f46bbc717a2f0fc8.001.1",
+    "source": "National Weather Service",
+    "source_type": "nws",
+    "published": "2026-12-28T23:42:00-05:00",
+    "summary": "...The Flood Warning continues for the following rivers in South\nCarolina...\n\nCongaree River At Congaree NP Near Gadsden affecting Richland and\nCalhoun Counties.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Congaree River at Congaree NP Near Gadsden.\n\n* WHEN...Until Thursday evening.\n\n* IMPACTS...At 15.0 feet, Flooding begins in the Congaree National\nPark. This will begin to produce flooding of portions of the lower\nboardwalk. At 17.0 feet, The access road to the Sandy Run\nsubdivision becomes flooded. The lower boardwalk in the Congaree\nNational Park becomes",
+    "category": "water",
+    "place": "Calhoun, SC",
+    "county": "Richland",
+    "query": "nws:alerts",
+    "first_seen": "2026-12-29T12:13:09.532406+00:00",
+    "score": 11.7,
+    "tier": "logged",
+    "signals": [
+      "water_signals:flooding",
+      "nws:capped",
+      "-stale:8h"
+    ],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "71750880cfcd",
+    "age_hours": 7.5
+  },
+  {
+    "title": "Folly Beach prepares for thousands of visitors ahead of New Year\u2019s Eve celebration",
+    "url": "https://www.counton2.com/news/local-news/folly-beach-prepares-for-thousands-of-visitors-ahead-of-new-years-eve-celebration/",
+    "source": "WCBD News 2",
+    "source_type": "outlet",
+    "published": "2026-12-29T03:14:08+00:00",
+    "summary": "FOLLY BEACH, S.C. (WCBD) \u2014 The City of Folly Beach is preparing to welcome thousands of visitors for its annual New Year\u2019s Eve celebration, featuring a traditional fireworks display and midnight Flip Flop Drop. City officials and event organizers outlined their preparations Monday, highlighting public safety measures, traffic restrictions and what visitors can expect Thursday [...]",
+    "category": "fire",
+    "place": "Folly Beach",
+    "county": "Charleston",
+    "query": "outlet:WCBD News 2",
+    "first_seen": "2026-12-29T12:12:48.038386+00:00",
+    "score": 0.0,
+    "tier": "logged",
+    "signals": [
+      "-stale:9h"
+    ],
+    "llm": null,
+    "cluster_size": 2,
+    "related": [
+      {
+        "title": "Folly Beach prepares for thousands of visitors ahead of New Year\u2019s Eve celebration",
+        "url": "https://www.counton2.com/news/folly-beach-prepares-for-thousands-of-visitors-ahead-of-new-years-eve-celebration/",
+        "source": "WCBD News 2"
+      }
+    ],
+    "id": "e3233ab730fd",
+    "age_hours": 9.0
+  },
+  {
+    "title": "Traffic stop involving vehicle near Clemson Blvd, Anderson SC",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOGRtcTlzYW5IUTV0Q0lNVzkyVlRjWkdYSzlxRVphNzUxQnJMZ3BsVVE4WWFkZ2xfWGh6djdXS0NBNEFLMFhsQXVfRnNkaHRFTlhjQmRveWVUajZaQUFfcklDbDFCM0FXVldhR05JYkhRSDA5aXJXRXIyc0g1US1FQWFEUlBxNGpkU1B5dW5OZ2RiN29oRkJDUElPcFFDS1NYRGFJVVhOQkFsdHd6WS0zYzRYNmUyenk3MHc?oc=5",
+    "source": "NewsBreak: Local News & Alerts",
+    "source_type": "google_news",
+    "published": "2026-12-28T22:04:12+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNOGRtcTlzYW5IUTV0Q0lNVzkyVlRjWkdYSzlxRVphNzUxQnJMZ3BsVVE4WWFkZ2xfWGh6djdXS0NBNEFLMFhsQXVfRnNkaHRFTlhjQmRveWVUajZaQUFfcklDbDFCM0FXVldhR05JYkhRSDA5aXJXRXIyc0g1US1FQWFEUlBxNGpkU1B5dW5OZ2RiN29oRkJDUElPcFFDS1NYRGFJVVhOQkFsdHd6WS0zYzRYNmUyenk3MHc?oc=5\" target=\"_blank\">Traffic stop involving vehicle near Clemson Blvd, Anderson SC</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NewsBreak: Local News & Alerts</font>",
+    "category": "fire",
+    "place": "Anderson",
+    "county": "Anderson",
+    "query": "\"commercial structure fire\"",
+    "first_seen": "2026-12-29T12:12:10.853418+00:00",
+    "score": 0.0,
+    "tier": "logged",
+    "signals": [
+      "-stale:14h"
+    ],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "8824b796b935",
+    "age_hours": 14.1
   }
 ]
