@@ -8137,5 +8137,101 @@
     "related": [],
     "id": "95c5a12b890e",
     "age_hours": 3.1
+  },
+  {
+    "title": "Flood Warning issued December 30 at 9:00PM EST until January 1 at 11:00PM EST by NWS Columbia SC",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bac3c5da2f8a7936d59cfc0441d1cc606bb476c5.001.1",
+    "source": "National Weather Service",
+    "source_type": "nws",
+    "published": "2026-12-30T21:00:00-05:00",
+    "summary": "...Forecast flooding changed to Minor severity and increased in\nduration for the following rivers in South Carolina...\n\nCongaree River At Congaree NP Near Gadsden affecting Richland and\nCalhoun Counties.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Thursday afternoon at noon EST.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Congaree River at Congaree NP Near Gadsden.\n\n* WHEN...Until Friday evening.\n\n* IMPACTS...At 15.0 feet, Flooding begins in the Congaree National\nPark. This will begin to produce flooding of portions of the lower\nboardwalk. A",
+    "category": "water",
+    "place": "Calhoun, SC",
+    "county": "Richland",
+    "query": "nws:alerts",
+    "first_seen": "2026-12-31T03:05:05.139006+00:00",
+    "score": 14.0,
+    "tier": "logged",
+    "signals": [
+      "water_signals:flooding",
+      "nws:capped"
+    ],
+    "llm": null,
+    "cluster_size": 2,
+    "related": [
+      {
+        "title": "Flood Warning issued December 30 at 9:18PM EST until December 31 at 7:00AM EST by NWS Columbia SC",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.164e8be664d399b131c484470d279350b2a26444.001.1",
+        "source": "National Weather Service"
+      }
+    ],
+    "id": "61bda83d5fa1",
+    "age_hours": 1.1
+  },
+  {
+    "title": "Driver brake-checking and forcing cars off I-77, Fort Mill SC",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcHZBYldjYzgwTDR3UEJUT2tqRy13ei1xMzRXMTJZdF9WNDJYUVg2b0JMc2lBMFJRNEJzQnlGN2pjem96Z0g4OUdvMjVoUDdLbDlUNk9XZUpMOEQycXM3QjlMRTNIeFlvMFdqYzdCTWR0aUV5VVcwTlJtYm9VS3g1TG4wUXhzU1BGTTIxTUNTVVZ5a0NtSEt5Tklac0d4aFJZVENtZHplNi16Um9nZW5PNmZEc2VEbHZuLU14ZkJHSWE?oc=5",
+    "source": "NewsBreak: Local News & Alerts",
+    "source_type": "google_news",
+    "published": "2026-12-30T16:38:01+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcHZBYldjYzgwTDR3UEJUT2tqRy13ei1xMzRXMTJZdF9WNDJYUVg2b0JMc2lBMFJRNEJzQnlGN2pjem96Z0g4OUdvMjVoUDdLbDlUNk9XZUpMOEQycXM3QjlMRTNIeFlvMFdqYzdCTWR0aUV5VVcwTlJtYm9VS3g1TG4wUXhzU1BGTTIxTUNTVVZ5a0NtSEt5Tklac0d4aFJZVENtZHplNi16Um9nZW5PNmZEc2VEbHZuLU14ZkJHSWE?oc=5\" target=\"_blank\">Driver brake-checking and forcing cars off I-77, Fort Mill SC</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NewsBreak: Local News & Alerts</font>",
+    "category": "fire",
+    "place": "Fort Mill",
+    "county": "York",
+    "query": "\"commercial\" \"fire\"",
+    "first_seen": "2026-12-31T03:04:04.193291+00:00",
+    "score": 11.3,
+    "tier": "logged",
+    "signals": [
+      "commercial_structure:mill",
+      "-stale:10h"
+    ],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "f8e99047fd9f",
+    "age_hours": 10.5
+  },
+  {
+    "title": "Checkpoint chase ends with shots fired at SC troopers",
+    "url": "https://www.wyff4.com/article/troopers-shooting-traffic-checkpoint-sc/74819630",
+    "source": "WYFF News 4",
+    "source_type": "outlet",
+    "published": "2026-12-31T01:31:00+00:00",
+    "summary": "<p>Authorities say a driver fired at troopers after a SC checkpoint stop, leading to assault charges.</p>",
+    "category": "fire",
+    "place": "",
+    "county": "",
+    "query": "outlet:WYFF News 4",
+    "first_seen": "2026-12-31T03:04:41.605617+00:00",
+    "score": 0.0,
+    "tier": "logged",
+    "signals": [],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "4d2714dacd40",
+    "age_hours": 1.6
+  },
+  {
+    "title": "Elgin house fire damaged food pantry serving up to 100 families a week, owner says",
+    "url": "https://www.wltx.com/article/news/community/elgin-house-fire-damaged-food-pantry-serving-up-to-100-families-week/101-a3a1ae89-3baa-4475-b0de-cba713b874b1",
+    "source": "WLTX News 19",
+    "source_type": "outlet",
+    "published": "2026-12-30T22:31:05+00:00",
+    "summary": "The owner of Homefront Harvest hopes to restock within a year. Other places in Elgin and Lugoff offer free food in the meantime.",
+    "category": "fire",
+    "place": "Lugoff",
+    "county": "Kershaw",
+    "query": "outlet:WLTX News 19",
+    "first_seen": "2026-12-31T03:04:20.464894+00:00",
+    "score": 0.0,
+    "tier": "logged",
+    "signals": [],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "059458da7937",
+    "age_hours": 4.6
   }
 ]

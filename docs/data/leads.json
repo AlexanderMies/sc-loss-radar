@@ -1,12 +1,42 @@
 {
-  "generated_at": "2026-12-30T22:29:52.596743+00:00",
+  "generated_at": "2026-12-31T03:05:05.345246+00:00",
   "counts": {
-    "total": 116,
+    "total": 119,
     "priority": 0,
     "watch": 0,
-    "logged": 116
+    "logged": 119
   },
   "leads": [
+    {
+      "title": "Flood Warning issued December 30 at 9:00PM EST until January 1 at 11:00PM EST by NWS Columbia SC",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bac3c5da2f8a7936d59cfc0441d1cc606bb476c5.001.1",
+      "source": "National Weather Service",
+      "source_type": "nws",
+      "published": "2026-12-30T21:00:00-05:00",
+      "summary": "...Forecast flooding changed to Minor severity and increased in\nduration for the following rivers in South Carolina...\n\nCongaree River At Congaree NP Near Gadsden affecting Richland and\nCalhoun Counties.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Thursday afternoon at noon EST.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Congaree River at Congaree NP Near Gadsden.\n\n* WHEN...Until Friday evening.\n\n* IMPACTS...At 15.0 feet, Flooding begins in the Congaree National\nPark. This will begin to produce flooding of portions of the lower\nboardwalk. A",
+      "category": "water",
+      "place": "Calhoun, SC",
+      "county": "Richland",
+      "query": "nws:alerts",
+      "first_seen": "2026-12-31T03:05:05.139006+00:00",
+      "score": 14.0,
+      "tier": "logged",
+      "signals": [
+        "water_signals:flooding",
+        "nws:capped"
+      ],
+      "llm": null,
+      "cluster_size": 2,
+      "related": [
+        {
+          "title": "Flood Warning issued December 30 at 9:18PM EST until December 31 at 7:00AM EST by NWS Columbia SC",
+          "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.164e8be664d399b131c484470d279350b2a26444.001.1",
+          "source": "National Weather Service"
+        }
+      ],
+      "id": "61bda83d5fa1",
+      "age_hours": 1.1
+    },
     {
       "title": "Bishopville Black Creek Wildlife Center pauses rescues after Christmas Day fire ruins critical medical supplies",
       "url": "https://www.wbtw.com/news/pee-dee/bishopville-black-creek-wildlife-center-pauses-rescues-after-christmas-day-fire-ruins-critical-medical-supplies/",
@@ -28,7 +58,94 @@
       "cluster_size": 1,
       "related": [],
       "id": "41b5659932ab",
-      "age_hours": 0.8
+      "age_hours": 5.4
+    },
+    {
+      "title": "Driver brake-checking and forcing cars off I-77, Fort Mill SC",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcHZBYldjYzgwTDR3UEJUT2tqRy13ei1xMzRXMTJZdF9WNDJYUVg2b0JMc2lBMFJRNEJzQnlGN2pjem96Z0g4OUdvMjVoUDdLbDlUNk9XZUpMOEQycXM3QjlMRTNIeFlvMFdqYzdCTWR0aUV5VVcwTlJtYm9VS3g1TG4wUXhzU1BGTTIxTUNTVVZ5a0NtSEt5Tklac0d4aFJZVENtZHplNi16Um9nZW5PNmZEc2VEbHZuLU14ZkJHSWE?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "source_type": "google_news",
+      "published": "2026-12-30T16:38:01+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcHZBYldjYzgwTDR3UEJUT2tqRy13ei1xMzRXMTJZdF9WNDJYUVg2b0JMc2lBMFJRNEJzQnlGN2pjem96Z0g4OUdvMjVoUDdLbDlUNk9XZUpMOEQycXM3QjlMRTNIeFlvMFdqYzdCTWR0aUV5VVcwTlJtYm9VS3g1TG4wUXhzU1BGTTIxTUNTVVZ5a0NtSEt5Tklac0d4aFJZVENtZHplNi16Um9nZW5PNmZEc2VEbHZuLU14ZkJHSWE?oc=5\" target=\"_blank\">Driver brake-checking and forcing cars off I-77, Fort Mill SC</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NewsBreak: Local News & Alerts</font>",
+      "category": "fire",
+      "place": "Fort Mill",
+      "county": "York",
+      "query": "\"commercial\" \"fire\"",
+      "first_seen": "2026-12-31T03:04:04.193291+00:00",
+      "score": 11.3,
+      "tier": "logged",
+      "signals": [
+        "commercial_structure:mill",
+        "-stale:10h"
+      ],
+      "llm": null,
+      "cluster_size": 1,
+      "related": [],
+      "id": "f8e99047fd9f",
+      "age_hours": 10.5
+    },
+    {
+      "title": "Checkpoint chase ends with shots fired at SC troopers",
+      "url": "https://www.wyff4.com/article/troopers-shooting-traffic-checkpoint-sc/74819630",
+      "source": "WYFF News 4",
+      "source_type": "outlet",
+      "published": "2026-12-31T01:31:00+00:00",
+      "summary": "<p>Authorities say a driver fired at troopers after a SC checkpoint stop, leading to assault charges.</p>",
+      "category": "fire",
+      "place": "",
+      "county": "",
+      "query": "outlet:WYFF News 4",
+      "first_seen": "2026-12-31T03:04:41.605617+00:00",
+      "score": 0.0,
+      "tier": "logged",
+      "signals": [],
+      "llm": null,
+      "cluster_size": 1,
+      "related": [],
+      "id": "4d2714dacd40",
+      "age_hours": 1.6
+    },
+    {
+      "title": "North Charleston police investigate overnight shots fired outside Spruill Avenue bar",
+      "url": "https://www.live5news.com/2026/12/30/north-charleston-police-investigate-overnight-shooting-outside-spruill-avenue-bar/",
+      "source": "WCSC Live 5 News",
+      "source_type": "outlet",
+      "published": "2026-12-30T23:10:31+00:00",
+      "summary": "North Charleston police are investigating a shots-fired incident at Bar on the Ave on Spruill Avenue after officers responded to a disturbance outside the bar at 10:13 p.m.",
+      "category": "fire",
+      "place": "North Charleston",
+      "county": "Charleston",
+      "query": "outlet:WCSC Live 5 News",
+      "first_seen": "2026-12-30T22:29:30.301895+00:00",
+      "score": 0.0,
+      "tier": "logged",
+      "signals": [],
+      "llm": null,
+      "cluster_size": 1,
+      "related": [],
+      "id": "f91817ac15d5",
+      "age_hours": 3.9
+    },
+    {
+      "title": "Elgin house fire damaged food pantry serving up to 100 families a week, owner says",
+      "url": "https://www.wltx.com/article/news/community/elgin-house-fire-damaged-food-pantry-serving-up-to-100-families-week/101-a3a1ae89-3baa-4475-b0de-cba713b874b1",
+      "source": "WLTX News 19",
+      "source_type": "outlet",
+      "published": "2026-12-30T22:31:05+00:00",
+      "summary": "The owner of Homefront Harvest hopes to restock within a year. Other places in Elgin and Lugoff offer free food in the meantime.",
+      "category": "fire",
+      "place": "Lugoff",
+      "county": "Kershaw",
+      "query": "outlet:WLTX News 19",
+      "first_seen": "2026-12-31T03:04:20.464894+00:00",
+      "score": 0.0,
+      "tier": "logged",
+      "signals": [],
+      "llm": null,
+      "cluster_size": 1,
+      "related": [],
+      "id": "059458da7937",
+      "age_hours": 4.6
     },
     {
       "title": "North Myrtle Beach Fire Department details kitten rescue from bridge",
@@ -55,28 +172,7 @@
         }
       ],
       "id": "e5ee6d37f5a2",
-      "age_hours": 0.6
-    },
-    {
-      "title": "North Charleston police investigate overnight shots fired outside Spruill Avenue bar",
-      "url": "https://www.live5news.com/2026/12/30/north-charleston-police-investigate-overnight-shooting-outside-spruill-avenue-bar/",
-      "source": "WCSC Live 5 News",
-      "source_type": "outlet",
-      "published": "2026-12-30T20:46:40+00:00",
-      "summary": "North Charleston police are investigating a shots-fired incident at Bar on the Ave on Spruill Avenue after officers responded to a disturbance outside the bar at 10:13 p.m.",
-      "category": "fire",
-      "place": "North Charleston",
-      "county": "Charleston",
-      "query": "outlet:WCSC Live 5 News",
-      "first_seen": "2026-12-30T22:29:30.301895+00:00",
-      "score": 0.0,
-      "tier": "logged",
-      "signals": [],
-      "llm": null,
-      "cluster_size": 1,
-      "related": [],
-      "id": "f91817ac15d5",
-      "age_hours": 1.7
+      "age_hours": 5.2
     },
     {
       "title": "Deputies: Upstate man charged in Georgia arson case",
@@ -92,12 +188,14 @@
       "first_seen": "2026-12-30T22:29:30.587215+00:00",
       "score": 0.0,
       "tier": "logged",
-      "signals": [],
+      "signals": [
+        "-stale:6h"
+      ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "33c4c6cf7965",
-      "age_hours": 1.9
+      "age_hours": 6.5
     },
     {
       "title": "Man accused of setting cars on fire in Georgia, arrested in Oconee County",
@@ -115,13 +213,14 @@
       "tier": "logged",
       "signals": [
         "commercial_structure:police department",
-        "-not_a_loss:vehicle fire"
+        "-not_a_loss:vehicle fire",
+        "-stale:7h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "dc7e27ce9d9d",
-      "age_hours": 2.7
+      "age_hours": 7.2
     },
     {
       "title": "Deputies: Seneca man extorted victim, set vehicle on fire in Georgia",
@@ -138,13 +237,14 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-not_a_loss:arrested"
+        "-not_a_loss:arrested",
+        "-stale:8h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "95c5a12b890e",
-      "age_hours": 3.1
+      "age_hours": 7.7
     },
     {
       "title": "Midway Fire Rescue welcomes new ladder truck to Pawleys Island station",
@@ -161,13 +261,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:7h"
+        "-stale:11h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "279409b93758",
-      "age_hours": 6.7
+      "age_hours": 11.3
     },
     {
       "title": "Firefighters called to brush fire in South Carolina find man's body, officials say",
@@ -185,13 +285,13 @@
       "tier": "logged",
       "signals": [
         "-not_a_loss:brush fire",
-        "-stale:8h"
+        "-stale:13h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "12d06b6098a5",
-      "age_hours": 8.3
+      "age_hours": 12.9
     },
     {
       "title": "Point Place Holdings acquires Simpsonville industrial building",
@@ -208,13 +308,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:9h"
+        "-stale:14h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "4a11a80f62b6",
-      "age_hours": 9.4
+      "age_hours": 14.0
     },
     {
       "title": "Crews respond to fire at two-story townhome in Mount Pleasant",
@@ -232,19 +332,13 @@
       "tier": "logged",
       "signals": [
         "-single_family:townhome",
-        "-stale:10h"
+        "-stale:14h"
       ],
       "llm": null,
-      "cluster_size": 2,
-      "related": [
-        {
-          "title": "Townhome fire in Mount Pleasant draws fire department response",
-          "url": "https://www.live5news.com/2026/12/30/townhome-fire-mount-pleasant-draws-fire-department-response/",
-          "source": "WCSC Live 5 News"
-        }
-      ],
+      "cluster_size": 1,
+      "related": [],
       "id": "3040eb5ae07a",
-      "age_hours": 9.6
+      "age_hours": 14.2
     },
     {
       "title": "Retired Kingstree fire chief Curtis Graham dies at 69",
@@ -261,13 +355,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:11h"
+        "-stale:16h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "c2a0a299bfff",
-      "age_hours": 11.2
+      "age_hours": 15.8
     },
     {
       "title": "Smoke reported in three-story apartment building, Mauldin SC",
@@ -285,13 +379,13 @@
       "tier": "logged",
       "signals": [
         "large_multifamily:apartment building",
-        "-stale:22h"
+        "-stale:26h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "a86ae63afaeb",
-      "age_hours": 21.8
+      "age_hours": 26.4
     },
     {
       "title": "Cat safely rescued from North Myrtle Beach bridge after outpouring of concern on social media",
@@ -308,13 +402,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:23h"
+        "-stale:27h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "c3cd4e849c6b",
-      "age_hours": 22.6
+      "age_hours": 27.2
     },
     {
       "title": "Fireworks safety: What Midlands residents should know before ringing in 2027",
@@ -331,13 +425,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:23h"
+        "-stale:27h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "6211f78756e5",
-      "age_hours": 22.6
+      "age_hours": 27.2
     },
     {
       "title": "FDA warns of burns, vision problems with popular LED face masks",
@@ -354,13 +448,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:25h"
+        "-stale:29h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "cbdbf61484ad",
-      "age_hours": 24.6
+      "age_hours": 29.2
     },
     {
       "title": "AG: SC joins multistate $80M settlement with Hyundai, Kia for engine fire hazard",
@@ -377,7 +471,7 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:26h"
+        "-stale:30h"
       ],
       "llm": null,
       "cluster_size": 2,
@@ -389,7 +483,7 @@
         }
       ],
       "id": "e998816f658e",
-      "age_hours": 25.9
+      "age_hours": 30.4
     },
     {
       "title": "Diabetic patient with high blood sugar at East Franklin St, Anderson SC",
@@ -406,13 +500,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:26h"
+        "-stale:31h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "998f4a9e4785",
-      "age_hours": 26.1
+      "age_hours": 30.7
     },
     {
       "title": "SLED investigating Awendaw-McClellanville Fire Dept. Chief for alleged misuse of funds",
@@ -429,13 +523,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:27h"
+        "-stale:31h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "d182a69ac9d5",
-      "age_hours": 26.8
+      "age_hours": 31.3
     },
     {
       "title": "Rideshare driver escapes gunfire in Anderson Co.",
@@ -452,13 +546,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:27h"
+        "-stale:32h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "b379bf3b0c5a",
-      "age_hours": 27.0
+      "age_hours": 31.6
     },
     {
       "title": "2 arrested, third suspect hospitalized after gunfire exchanged during attempted armed robbery near Conway",
@@ -477,13 +571,13 @@
       "signals": [
         "commercial_structure:police department",
         "-not_a_loss:arrested",
-        "-stale:27h"
+        "-stale:32h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "e9647562dc30",
-      "age_hours": 27.1
+      "age_hours": 31.7
     },
     {
       "title": "Coroner: Man\u2019s remains found at scene of Fairfield County fire",
@@ -500,13 +594,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:29h"
+        "-stale:34h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "6f4fbad930d4",
-      "age_hours": 29.5
+      "age_hours": 34.0
     },
     {
       "title": "Charleston-area New Year\u2019s Eve events to ring in 2027",
@@ -523,13 +617,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:30h"
+        "-stale:34h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "08d062a15fad",
-      "age_hours": 29.7
+      "age_hours": 34.3
     },
     {
       "title": "Flood Warning issued December 29 at 10:41AM EST by NWS Charleston SC",
@@ -547,12 +641,12 @@
       "tier": "logged",
       "signals": [
         "water_signals:flooding",
-        "coverage:3_outlets",
+        "coverage:4_outlets",
         "nws:capped",
-        "-stale:31h"
+        "-stale:35h"
       ],
       "llm": null,
-      "cluster_size": 3,
+      "cluster_size": 4,
       "related": [
         {
           "title": "Flood Warning issued December 30 at 10:42AM EST by NWS Charleston SC",
@@ -563,10 +657,15 @@
           "title": "Flood Warning issued December 30 at 10:42AM EST by NWS Charleston SC",
           "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a04a9ecb611a56de56f0b08eb8052192e935dbd2.002.1",
           "source": "National Weather Service"
+        },
+        {
+          "title": "Flood Warning issued December 30 at 8:43PM EST by NWS Charleston SC",
+          "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a4ea43f9ff70587bb5744e64154f0cdcd8489b32.002.1",
+          "source": "National Weather Service"
         }
       ],
       "id": "08c1ce74f59b",
-      "age_hours": 30.8
+      "age_hours": 35.4
     },
     {
       "title": "Driver killed after roll-over collision on Lowcountry Hwy: CCFR",
@@ -583,13 +682,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:31h"
+        "-stale:36h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "c0a177bef4e4",
-      "age_hours": 31.1
+      "age_hours": 35.7
     },
     {
       "title": "Crews save Christmas presents in Upstate house fire, officials report",
@@ -606,13 +705,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:31h"
+        "-stale:36h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "07e60c2911f5",
-      "age_hours": 31.3
+      "age_hours": 35.9
     },
     {
       "title": "Flood Warning issued December 29 at 9:29AM EST by NWS Wilmington NC",
@@ -630,12 +729,12 @@
       "tier": "logged",
       "signals": [
         "water_signals:flooding",
-        "coverage:5_outlets",
+        "coverage:6_outlets",
         "nws:capped",
-        "-stale:32h"
+        "-stale:37h"
       ],
       "llm": null,
-      "cluster_size": 5,
+      "cluster_size": 6,
       "related": [
         {
           "title": "Flood Warning issued December 29 at 8:58PM EST by NWS Wilmington NC",
@@ -656,10 +755,15 @@
           "title": "Flood Warning issued December 30 at 10:39AM EST by NWS Wilmington NC",
           "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.06133fa17e3e1407bdba64545d2f4940d2b5519f.003.1",
           "source": "National Weather Service"
+        },
+        {
+          "title": "Flood Warning issued December 30 at 8:44PM EST by NWS Wilmington NC",
+          "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7ae4b73e581799f64edacc89fd3c0a52f8ea96cc.003.1",
+          "source": "National Weather Service"
         }
       ],
       "id": "a6e13aaf96df",
-      "age_hours": 32.0
+      "age_hours": 36.6
     },
     {
       "title": "Recent Horry County, Pee Dee fires prompt cold-weather home safety reminders",
@@ -677,13 +781,13 @@
       "tier": "logged",
       "signals": [
         "scale:displaced",
-        "-stale:33h"
+        "-stale:38h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "63b1dadd9bbc",
-      "age_hours": 33.4
+      "age_hours": 37.9
     },
     {
       "title": "Fall River woman sentenced after leading sex trafficking conspiracy that victimized two minors, one adult, through Massachusetts, Rhode Island, South Carolina",
@@ -701,13 +805,13 @@
       "tier": "logged",
       "signals": [
         "-not_a_loss:sentenced",
-        "-stale:36h"
+        "-stale:40h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "d43908c0b3eb",
-      "age_hours": 35.7
+      "age_hours": 40.3
     },
     {
       "title": "How many of Mount Pleasant\u2019s vape, smoke shops would be affected by pending restrictions?",
@@ -724,13 +828,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:36h"
+        "-stale:41h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "77d28da82533",
-      "age_hours": 36.5
+      "age_hours": 41.1
     },
     {
       "title": "Flood Warning issued December 28 at 11:42PM EST until December 31 at 7:00PM EST by NWS Columbia SC",
@@ -750,7 +854,7 @@
         "water_signals:flooding",
         "coverage:9_outlets",
         "nws:capped",
-        "-stale:42h"
+        "-stale:46h"
       ],
       "llm": null,
       "cluster_size": 9,
@@ -797,7 +901,7 @@
         }
       ],
       "id": "71750880cfcd",
-      "age_hours": 41.8
+      "age_hours": 46.4
     },
     {
       "title": "Folly Beach prepares for thousands of visitors ahead of New Year\u2019s Eve celebration",
@@ -814,13 +918,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:43h"
+        "-stale:48h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "e3233ab730fd",
-      "age_hours": 43.3
+      "age_hours": 47.8
     },
     {
       "title": "Where to Ring in 2027: New Year\u2019s Eve event happening in Myrtle Beach",
@@ -837,13 +941,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:44h"
+        "-stale:49h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "605b8b968c8b",
-      "age_hours": 44.1
+      "age_hours": 48.7
     },
     {
       "title": "Horry County officials work to prevent overdoses following Christmas holiday spike",
@@ -860,13 +964,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:47h"
+        "-stale:52h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "fd5fac407aca",
-      "age_hours": 47.3
+      "age_hours": 51.9
     },
     {
       "title": "Traffic stop involving vehicle near Clemson Blvd, Anderson SC",
@@ -883,7 +987,7 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:48h"
+        "-stale:53h"
       ],
       "llm": null,
       "cluster_size": 2,
@@ -895,7 +999,7 @@
         }
       ],
       "id": "8824b796b935",
-      "age_hours": 48.4
+      "age_hours": 53.0
     },
     {
       "title": "\u2018Extremely grateful\u2019: Pastor\u2019s family to rebuild after losing home to fire before holidays",
@@ -913,7 +1017,7 @@
       "tier": "logged",
       "signals": [
         "coverage:3_outlets",
-        "-stale:49h"
+        "-stale:53h"
       ],
       "llm": null,
       "cluster_size": 3,
@@ -930,7 +1034,7 @@
         }
       ],
       "id": "3238bce55b8a",
-      "age_hours": 48.6
+      "age_hours": 53.2
     },
     {
       "title": "TRAFFIC ADVISORY/VEHICLE FIRE - HIGHWAY 31\n\nPlease avoid the area of Highway 31, just north of Highway 501, as Highway 501-bound traffic is currently blocked due to response to a vehicle fire incident in which flames were showing upon firefighter arrival.\n\nThis incident is under control. The fire has been extinguished.\n\nOne vehicle was destroyed by fire.\n\nThere are no reported injuries.\n\nHorry County Fire Rescue was dispatched at 3:21 p.m.\n\nPlease avoid the area to avoid delays, and for the safety of those on scene.\n\nSouth Carolina Highway Patrol is assisting.\n\n#HCFR",
@@ -948,13 +1052,13 @@
       "tier": "logged",
       "signals": [
         "-not_a_loss:vehicle fire",
-        "-stale:49h"
+        "-stale:54h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "3ca87e69010c",
-      "age_hours": 49.1
+      "age_hours": 53.7
     },
     {
       "title": "TRAFFIC ADVISORY - HIGHWAY 501\n\nPlease avoid the area of Highway 501 and Landmark Road in Conway, as lanes of traffic are currently blocked due to response to a two-vehicle crash.\n\nOne person is being transported to the hospital with injuries at this time.\n\nHorry County Fire Rescue was dispatched at 3:11 p.m.\n\nSouth Carolina Highway Patrol is investigating.\n\nPlease avoid the area to avoid possible delays, and for the safety of those on scene.\n\n#HCFR",
@@ -972,7 +1076,7 @@
       "tier": "logged",
       "signals": [
         "commercial_structure:hospital",
-        "-stale:50h"
+        "-stale:54h"
       ],
       "llm": null,
       "cluster_size": 2,
@@ -984,7 +1088,7 @@
         }
       ],
       "id": "a52c6bd1eea1",
-      "age_hours": 49.8
+      "age_hours": 54.4
     },
     {
       "title": "Palmetto Isle Drive closed due to structure fire, police say",
@@ -1002,13 +1106,13 @@
       "tier": "logged",
       "signals": [
         "commercial_structure:police department",
-        "-stale:53h"
+        "-stale:57h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "293ed91fab34",
-      "age_hours": 52.8
+      "age_hours": 57.4
     },
     {
       "title": "Crews respond to fire in Rivertowne area",
@@ -1026,13 +1130,13 @@
       "tier": "logged",
       "signals": [
         "commercial_structure:police department",
-        "-stale:53h"
+        "-stale:57h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "de42c48e72b0",
-      "age_hours": 52.9
+      "age_hours": 57.5
     },
     {
       "title": "Crews responding to gas leak in Cane Bay area",
@@ -1050,13 +1154,13 @@
       "tier": "logged",
       "signals": [
         "scale:acres",
-        "-stale:53h"
+        "-stale:58h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "36c22ed200a1",
-      "age_hours": 53.4
+      "age_hours": 58.0
     },
     {
       "title": "Crews respond to 2-alarm house fire in Bennettsville overnight",
@@ -1075,13 +1179,13 @@
       "signals": [
         "alarm_level:two-alarm",
         "-single_family:single-family home",
-        "-stale:55h"
+        "-stale:60h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "ef814ca8e51b",
-      "age_hours": 54.9
+      "age_hours": 59.5
     },
     {
       "title": "Florence County mobile home heavily damaged in late-night fire",
@@ -1100,13 +1204,13 @@
       "signals": [
         "scale:heavy damage",
         "-single_family:mobile home",
-        "-stale:57h"
+        "-stale:61h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "aff158089877",
-      "age_hours": 56.6
+      "age_hours": 61.2
     },
     {
       "title": "STRUCTURE FIRE - DEER CREEK ROAD\n\nAt 5:48 a.m., Horry County Fire Rescue was dispatched to a reported multi-unit residential structure fire on Deer Creek Road in Surfside Beach.\n\nThis incident is under control. \n\nAn apparent air conditioning equipment fire spread to a nearby residence, with significant damage to one unit.\n\nThere are no reported injuries at this time.\n\nTwo people will be displaced as a result of this incident and offered assistance from American Red Cross of South Carolina.\n\nCrews will be ventilating the structure.\n\nSurfside Beach Fire Department and Myrtle Beach Fire Department assisted.\n\nThe cause of this fire will be under investigation.\n\n#HCFR",
@@ -1126,7 +1230,7 @@
         "scale:displaced",
         "-single_family:residence",
         "coverage:4_outlets",
-        "-stale:59h"
+        "-stale:63h"
       ],
       "llm": null,
       "cluster_size": 4,
@@ -1148,7 +1252,7 @@
         }
       ],
       "id": "3275180511ed",
-      "age_hours": 58.9
+      "age_hours": 63.5
     },
     {
       "title": "Business fire alarm at Old Dominion, Duncan SC",
@@ -1165,13 +1269,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:64h"
+        "-stale:69h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "46f707319120",
-      "age_hours": 64.4
+      "age_hours": 69.0
     },
     {
       "title": "Flood Warning issued December 27 at 9:28PM EST by NWS Wilmington NC",
@@ -1191,7 +1295,7 @@
         "water_signals:flooding",
         "coverage:6_outlets",
         "nws:capped",
-        "-stale:68h"
+        "-stale:73h"
       ],
       "llm": null,
       "cluster_size": 6,
@@ -1223,7 +1327,7 @@
         }
       ],
       "id": "d91895ab34e1",
-      "age_hours": 68.0
+      "age_hours": 72.6
     },
     {
       "title": "62-year-old woman with leg pain at apartment, Anderson SC",
@@ -1241,7 +1345,7 @@
       "tier": "logged",
       "signals": [
         "coverage:5_outlets",
-        "-stale:70h"
+        "-stale:74h"
       ],
       "llm": null,
       "cluster_size": 5,
@@ -1268,7 +1372,7 @@
         }
       ],
       "id": "7ce8b20de68f",
-      "age_hours": 69.6
+      "age_hours": 74.2
     },
     {
       "title": "Midlands shoppers stock up on fireworks ahead of New Year's Eve",
@@ -1285,13 +1389,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:70h"
+        "-stale:75h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "891b5b8acc70",
-      "age_hours": 70.3
+      "age_hours": 74.9
     },
     {
       "title": "Coroner responds to deadly Upstate house fire",
@@ -1308,13 +1412,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:71h"
+        "-stale:75h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "8ad142a4fb68",
-      "age_hours": 70.7
+      "age_hours": 75.3
     },
     {
       "title": "Coroner: one dead in Laurens County house fire",
@@ -1331,13 +1435,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:72h"
+        "-stale:76h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "216a8512b646",
-      "age_hours": 71.6
+      "age_hours": 76.2
     },
     {
       "title": "House destroyed in Cherokee County fire",
@@ -1354,13 +1458,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:73h"
+        "-stale:78h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "dd96a7861af1",
-      "age_hours": 73.3
+      "age_hours": 77.9
     },
     {
       "title": "Flood Warning issued December 27 at 6:23AM EST until December 28 at 12:15PM EST by NWS Columbia SC",
@@ -1380,7 +1484,7 @@
         "water_signals:flooding",
         "coverage:15_outlets",
         "nws:capped",
-        "-stale:83h"
+        "-stale:88h"
       ],
       "llm": null,
       "cluster_size": 15,
@@ -1457,7 +1561,7 @@
         }
       ],
       "id": "d230f9e3dd36",
-      "age_hours": 83.1
+      "age_hours": 87.7
     },
     {
       "title": "Fire alarm sounding at Watermark Lane residence, Anderson SC",
@@ -1475,7 +1579,7 @@
       "tier": "logged",
       "signals": [
         "-single_family:residence",
-        "-stale:89h"
+        "-stale:94h"
       ],
       "llm": null,
       "cluster_size": 2,
@@ -1487,7 +1591,7 @@
         }
       ],
       "id": "1f5b1e4ab3c4",
-      "age_hours": 89.0
+      "age_hours": 93.6
     },
     {
       "title": "Traffic stop on occupied Chevy Tahoe at Spinks, Travelers Rest SC",
@@ -1504,13 +1608,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:90h"
+        "-stale:94h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "4b0a129962e1",
-      "age_hours": 89.9
+      "age_hours": 94.4
     },
     {
       "title": "First Alert | River Flooding in Lumberton and the Pee Dee",
@@ -1528,13 +1632,13 @@
       "tier": "logged",
       "signals": [
         "water_signals:flooding",
-        "-stale:94h"
+        "-stale:99h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "8bb37add1f0f",
-      "age_hours": 94.5
+      "age_hours": 99.0
     },
     {
       "title": "Two injured in Greenwood house fire",
@@ -1551,13 +1655,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:95h"
+        "-stale:99h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "17762c96b5b7",
-      "age_hours": 94.8
+      "age_hours": 99.4
     },
     {
       "title": "Officials: Two hospitalized after Upstate fire",
@@ -1574,13 +1678,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:95h"
+        "-stale:100h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "8c82297f9cf9",
-      "age_hours": 95.1
+      "age_hours": 99.7
     },
     {
       "title": "Holiday Fire Safety: Simpsonville firefighters teach families at first-ever event",
@@ -1597,13 +1701,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:95h"
+        "-stale:100h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "7d20c9faf66d",
-      "age_hours": 95.4
+      "age_hours": 100.0
     },
     {
       "title": "66-year-old man reports chest pain at Shawnee Avenue, Anderson SC",
@@ -1620,7 +1724,7 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:97h"
+        "-stale:101h"
       ],
       "llm": null,
       "cluster_size": 2,
@@ -1632,7 +1736,7 @@
         }
       ],
       "id": "e051173e1c2a",
-      "age_hours": 96.9
+      "age_hours": 101.5
     },
     {
       "title": "False alarm at school commercial fire system, Anderson SC",
@@ -1652,7 +1756,7 @@
         "commercial_structure:school",
         "-not_a_loss:false alarm",
         "coverage:6_outlets",
-        "-stale:97h"
+        "-stale:102h"
       ],
       "llm": null,
       "cluster_size": 6,
@@ -1684,7 +1788,7 @@
         }
       ],
       "id": "1a7e8bec7b87",
-      "age_hours": 96.9
+      "age_hours": 101.5
     },
     {
       "title": "1 hospitalized after propane tank explosion sparks woods fire in Socastee",
@@ -1702,13 +1806,13 @@
       "tier": "logged",
       "signals": [
         "commercial_structure:hospital",
-        "-stale:101h"
+        "-stale:106h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "9a32c3106b28",
-      "age_hours": 101.3
+      "age_hours": 105.9
     },
     {
       "title": "Several displaced after apartment fire, Florence County Fire Rescue says",
@@ -1727,13 +1831,13 @@
       "signals": [
         "scale:displaced",
         "large_multifamily:apartment complex",
-        "-stale:103h"
+        "-stale:108h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "dce10d7d930e",
-      "age_hours": 102.9
+      "age_hours": 107.5
     },
     {
       "title": "Flood Warning issued December 26 at 9:26AM EST by NWS Wilmington NC",
@@ -1753,7 +1857,7 @@
         "water_signals:flooding",
         "coverage:9_outlets",
         "nws:capped",
-        "-stale:104h"
+        "-stale:109h"
       ],
       "llm": null,
       "cluster_size": 9,
@@ -1800,7 +1904,7 @@
         }
       ],
       "id": "407adb16807d",
-      "age_hours": 104.1
+      "age_hours": 108.7
     },
     {
       "title": "Walhalla fire destroys businesses, but community rallies",
@@ -1817,13 +1921,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:112h"
+        "-stale:117h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "56f8c51f8f6b",
-      "age_hours": 112.2
+      "age_hours": 116.8
     },
     {
       "title": "Traffic stop involving two vehicles at restaurant, Anderson SC",
@@ -1841,7 +1945,7 @@
       "tier": "logged",
       "signals": [
         "commercial_structure:restaurant",
-        "-stale:117h"
+        "-stale:121h"
       ],
       "llm": null,
       "cluster_size": 2,
@@ -1853,7 +1957,7 @@
         }
       ],
       "id": "e6eb72421291",
-      "age_hours": 116.7
+      "age_hours": 121.3
     },
     {
       "title": "Part of West Columbia Riverwalk closed due to flooding",
@@ -1871,13 +1975,13 @@
       "tier": "logged",
       "signals": [
         "water_signals:flooding",
-        "-stale:119h"
+        "-stale:124h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "14aaddda507d",
-      "age_hours": 119.2
+      "age_hours": 123.8
     },
     {
       "title": "Christmas on the clock, first responders keep the holiday safe",
@@ -1894,13 +1998,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:121h"
+        "-stale:126h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "3212256fa495",
-      "age_hours": 121.2
+      "age_hours": 125.8
     },
     {
       "title": "5 people displaced due to Christmas fire, Horry County Fire Rescue says",
@@ -1918,13 +2022,13 @@
       "tier": "logged",
       "signals": [
         "scale:displaced",
-        "-stale:126h"
+        "-stale:131h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "b19d5f0fa5cb",
-      "age_hours": 126.5
+      "age_hours": 131.0
     },
     {
       "title": "South Carolina Sets Trapping Season at Dec. 1 to Mar. 1, but a Commercial Fur License Is Required Before You Set a Trap",
@@ -1941,13 +2045,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:127h"
+        "-stale:131h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "ef51d8eb0c24",
-      "age_hours": 126.8
+      "age_hours": 131.4
     },
     {
       "title": "2 injured in Christmas Eve collision, Horry County Fire Rescue says",
@@ -1964,13 +2068,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:127h"
+        "-stale:132h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "2dfd7f9aa196",
-      "age_hours": 127.3
+      "age_hours": 131.9
     },
     {
       "title": "Flood Warning issued December 25 at 7:53AM EST until December 29 at 1:45AM EST by NWS Columbia SC",
@@ -1990,7 +2094,7 @@
         "water_signals:flooding",
         "coverage:17_outlets",
         "nws:capped",
-        "-stale:130h"
+        "-stale:134h"
       ],
       "llm": null,
       "cluster_size": 17,
@@ -2077,7 +2181,7 @@
         }
       ],
       "id": "c82db3c121ae",
-      "age_hours": 129.6
+      "age_hours": 134.2
     },
     {
       "title": "Bird strike forces American Airlines flight to return to Myrtle Beach - ABC News",
@@ -2094,13 +2198,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:131h"
+        "-stale:135h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "1715b4fcc43d",
-      "age_hours": 130.6
+      "age_hours": 135.2
     },
     {
       "title": "Christmas lights, trees, and chargers: fire safety tips for the holidays",
@@ -2117,13 +2221,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:143h"
+        "-stale:148h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "9498e00e2d57",
-      "age_hours": 143.2
+      "age_hours": 147.8
     },
     {
       "title": "Small appliance fire prompts hotel evacuations in Horry County",
@@ -2141,13 +2245,13 @@
       "tier": "logged",
       "signals": [
         "commercial_structure:hotel",
-        "-stale:143h"
+        "-stale:148h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "2a05031c9efc",
-      "age_hours": 143.3
+      "age_hours": 147.9
     },
     {
       "title": "1 person trapped inside their vehicle following canal crash, Florence County Fire Rescue says",
@@ -2164,7 +2268,7 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:145h"
+        "-stale:149h"
       ],
       "llm": null,
       "cluster_size": 2,
@@ -2176,7 +2280,7 @@
         }
       ],
       "id": "1c4c806ddb5f",
-      "age_hours": 144.6
+      "age_hours": 149.2
     },
     {
       "title": "Flood Warning issued December 24 at 2:14PM EST by NWS Charleston SC",
@@ -2196,7 +2300,7 @@
         "water_signals:flooding",
         "coverage:7_outlets",
         "nws:capped",
-        "-stale:147h"
+        "-stale:152h"
       ],
       "llm": null,
       "cluster_size": 7,
@@ -2233,7 +2337,7 @@
         }
       ],
       "id": "fbee1d817315",
-      "age_hours": 147.3
+      "age_hours": 151.9
     },
     {
       "title": "Police: 1 hurt after vehicle crashes into utility pole in Batesburg-Leesville",
@@ -2250,13 +2354,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:149h"
+        "-stale:153h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "41db07d51c87",
-      "age_hours": 148.9
+      "age_hours": 153.5
     },
     {
       "title": "Horry County home seriously damaged in fire",
@@ -2273,13 +2377,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:151h"
+        "-stale:155h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "3ef90a8c76a7",
-      "age_hours": 150.8
+      "age_hours": 155.4
     },
     {
       "title": "Is Bundling Car and Home Insurance in South Carolina Always Cheaper? What Drivers Should Know",
@@ -2296,13 +2400,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:156h"
+        "-stale:160h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "bb4ec0898fcb",
-      "age_hours": 155.6
+      "age_hours": 160.2
     },
     {
       "title": "South Carolina man sentenced to up to 5 years for robbing Lancaster teen at gunpoint",
@@ -2320,13 +2424,13 @@
       "tier": "logged",
       "signals": [
         "-not_a_loss:sentenced",
-        "-stale:157h"
+        "-stale:161h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "c90085d4656e",
-      "age_hours": 156.6
+      "age_hours": 161.2
     },
     {
       "title": "TRAFFIC ADVISORY - RED BLUFF ROAD\n\nPlease avoid the area of Red Bluff Road near Dixie Court, as all lanes of Red Bluff Road traffic are blocked between highways 366 and 777 due to response to a traffic incident involving a single vehicle that struck a large fallen tree in the roadway.\n\nOne person is being transported to the hospital with injuries at this time.\n\nUtility crews will be en route to help remove the large tree and repair damaged lines.\n\nSouth Carolina Highway Patrol and SCDOT are assisting.\n\nHorry County Fire Rescue was dispatched at 3:39 a.m.\n\nPlease avoid the area to avoid delays, and for the safety of those on scene.\n\nThe roadway is expected to be blocked for an extended duration.\n\n#HCFR",
@@ -2345,7 +2449,7 @@
       "signals": [
         "commercial_structure:hospital",
         "coverage:5_outlets",
-        "-stale:157h"
+        "-stale:161h"
       ],
       "llm": null,
       "cluster_size": 5,
@@ -2372,7 +2476,7 @@
         }
       ],
       "id": "a9cd90fb0a09",
-      "age_hours": 156.7
+      "age_hours": 161.3
     },
     {
       "title": "STRUCTURE FIRE - BEECH FORK DRIVE\n\nAt 3:07 a.m., Horry County Fire Rescue was dispatched to a reported residential structure fire on Beech Fork Drive in Little River, with fire showing upon firefighter arrival.\n\nThis incident is under control. \n\nA residence sustained heavy fire damage.\n\nThere are no reported injuries.\n\nThe cause of this fire will be under investigation.\n\n#HCFR",
@@ -2391,7 +2495,7 @@
       "signals": [
         "-single_family:residence",
         "coverage:13_outlets",
-        "-stale:157h"
+        "-stale:162h"
       ],
       "llm": null,
       "cluster_size": 13,
@@ -2458,7 +2562,7 @@
         }
       ],
       "id": "1c825a57f925",
-      "age_hours": 157.5
+      "age_hours": 162.1
     },
     {
       "title": "Felony vehicle stop on Whitehall Road, Anderson SC",
@@ -2475,7 +2579,7 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:158h"
+        "-stale:162h"
       ],
       "llm": null,
       "cluster_size": 2,
@@ -2487,7 +2591,7 @@
         }
       ],
       "id": "f536f8fc160d",
-      "age_hours": 157.8
+      "age_hours": 162.4
     },
     {
       "title": "Man dies after Salem house fire, coroner says",
@@ -2504,13 +2608,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:165h"
+        "-stale:169h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "fe9964bc3d91",
-      "age_hours": 164.6
+      "age_hours": 169.2
     },
     {
       "title": "Charleston officials warn drivers about flooded roadways ahead of heavy rain",
@@ -2528,13 +2632,13 @@
       "tier": "logged",
       "signals": [
         "water_signals:flooded",
-        "-stale:168h"
+        "-stale:173h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "a61d4ee694b2",
-      "age_hours": 168.0
+      "age_hours": 172.6
     },
     {
       "title": "Seneca names new City Administrator",
@@ -2551,13 +2655,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:170h"
+        "-stale:175h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "1c682c1b0b8e",
-      "age_hours": 170.1
+      "age_hours": 174.7
     },
     {
       "title": "Flooding, downed trees reported in Upstate",
@@ -2575,13 +2679,13 @@
       "tier": "logged",
       "signals": [
         "water_signals:flooding",
-        "-stale:173h"
+        "-stale:178h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "8b3448859941",
-      "age_hours": 173.1
+      "age_hours": 177.7
     },
     {
       "title": "Flood Warning issued December 23 at 11:18AM EST until December 28 at 1:00AM EST by NWS Columbia SC",
@@ -2601,7 +2705,7 @@
         "water_signals:flooding",
         "coverage:20_outlets",
         "nws:capped",
-        "-stale:174h"
+        "-stale:179h"
       ],
       "llm": null,
       "cluster_size": 20,
@@ -2703,7 +2807,7 @@
         }
       ],
       "id": "3d5a0170891e",
-      "age_hours": 174.2
+      "age_hours": 178.8
     },
     {
       "title": "Heavy rain during holiday travel: What to do if you encounter flooded roads",
@@ -2721,13 +2825,13 @@
       "tier": "logged",
       "signals": [
         "water_signals:flooded",
-        "-stale:175h"
+        "-stale:180h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "0335e33713c9",
-      "age_hours": 175.1
+      "age_hours": 179.7
     },
     {
       "title": "All lanes back open after vehicle fire shuts down I-85 in Cherokee Co.",
@@ -2745,13 +2849,13 @@
       "tier": "logged",
       "signals": [
         "-not_a_loss:vehicle fire",
-        "-stale:177h"
+        "-stale:182h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "f4f12f9d16cc",
-      "age_hours": 177.0
+      "age_hours": 181.6
     },
     {
       "title": "Vehicle fire blocks all lanes on I-85 North",
@@ -2769,13 +2873,13 @@
       "tier": "logged",
       "signals": [
         "-not_a_loss:vehicle fire",
-        "-stale:177h"
+        "-stale:182h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "ae44217c3880",
-      "age_hours": 177.1
+      "age_hours": 181.7
     },
     {
       "title": "Pickens Co. opens shelter ahead of heavy rain",
@@ -2793,13 +2897,13 @@
       "tier": "logged",
       "signals": [
         "water_signals:flooding",
-        "-stale:178h"
+        "-stale:183h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "2a9350c76176",
-      "age_hours": 178.1
+      "age_hours": 182.7
     },
     {
       "title": "Tracking Severe Weather Wednesday",
@@ -2817,13 +2921,13 @@
       "tier": "logged",
       "signals": [
         "water_signals:flooding",
-        "-stale:178h"
+        "-stale:183h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "0a86b962c8f1",
-      "age_hours": 178.2
+      "age_hours": 182.8
     },
     {
       "title": "Greenville braces for flooding as heavy rain moves in",
@@ -2841,13 +2945,13 @@
       "tier": "logged",
       "signals": [
         "water_signals:flooding",
-        "-stale:179h"
+        "-stale:183h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "91f192a05e59",
-      "age_hours": 178.9
+      "age_hours": 183.5
     },
     {
       "title": "Firefighters Feeding Families provides groceries to more than 800 Midlands households in 2026",
@@ -2864,13 +2968,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:188h"
+        "-stale:193h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "ec286f695c7c",
-      "age_hours": 188.1
+      "age_hours": 192.7
     },
     {
       "title": "Lyman residents tired of waiting as Meadow Street stays collapsed 17 months after storm",
@@ -2889,13 +2993,13 @@
       "signals": [
         "water_signals:flooding",
         "-stale:months after",
-        "-stale:190h"
+        "-stale:194h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "34d5ada6dce0",
-      "age_hours": 189.7
+      "age_hours": 194.3
     },
     {
       "title": "Upstate emergency management departments reveal preparations for flooding threat",
@@ -2913,13 +3017,13 @@
       "tier": "logged",
       "signals": [
         "water_signals:flooding",
-        "-stale:190h"
+        "-stale:194h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "c95fff452c0c",
-      "age_hours": 189.9
+      "age_hours": 194.4
     },
     {
       "title": "Community continues to step up for North Charleston fire victims after homes, belongings lost",
@@ -2937,13 +3041,13 @@
       "tier": "logged",
       "signals": [
         "scale:displaced",
-        "-stale:191h"
+        "-stale:196h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "1f6d431463ca",
-      "age_hours": 191.2
+      "age_hours": 195.8
     },
     {
       "title": "The Gift of Showing Up: Community steps up for families displaced after devastating North Charleston fire",
@@ -2961,13 +3065,13 @@
       "tier": "logged",
       "signals": [
         "scale:displaced",
-        "-stale:192h"
+        "-stale:196h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "3da5f2557b4c",
-      "age_hours": 191.5
+      "age_hours": 196.1
     },
     {
       "title": "Goose Creek man arrested after shooting injures 3 in North Charleston",
@@ -2986,13 +3090,13 @@
       "signals": [
         "commercial_structure:shopping center",
         "-not_a_loss:arrested",
-        "-stale:192h"
+        "-stale:196h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "88594550345e",
-      "age_hours": 191.5
+      "age_hours": 196.1
     },
     {
       "title": "NCPD arrests man in connection with shooting that injured 3 at shopping center",
@@ -3011,13 +3115,13 @@
       "signals": [
         "commercial_structure:shopping center",
         "-not_a_loss:arrested",
-        "-stale:193h"
+        "-stale:198h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "05d0731b7104",
-      "age_hours": 193.1
+      "age_hours": 197.7
     },
     {
       "title": "Dump truck overturns, spills rock onto road after Horry County crash; 2 injured",
@@ -3034,13 +3138,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:193h"
+        "-stale:198h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "432e547f2d86",
-      "age_hours": 193.2
+      "age_hours": 197.7
     },
     {
       "title": "Crews respond to structure fire in St. George Tuesday: DCFR",
@@ -3058,13 +3162,13 @@
       "tier": "logged",
       "signals": [
         "-single_family:residence",
-        "-stale:193h"
+        "-stale:198h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "62ea40fd6686",
-      "age_hours": 193.4
+      "age_hours": 198.0
     },
     {
       "title": "Two arrested after vehicle pursuit involving drugs, firearm: DCSO",
@@ -3082,13 +3186,13 @@
       "tier": "logged",
       "signals": [
         "-not_a_loss:arrested",
-        "-stale:193h"
+        "-stale:198h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "6ff5e2442ae2",
-      "age_hours": 193.4
+      "age_hours": 198.0
     },
     {
       "title": "2 injured in Darlington County shooting; deputies ask public to avoid area",
@@ -3106,13 +3210,13 @@
       "tier": "logged",
       "signals": [
         "commercial_structure:hospital",
-        "-stale:195h"
+        "-stale:199h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "98f5201870b2",
-      "age_hours": 194.9
+      "age_hours": 199.5
     },
     {
       "title": "Point Place Holdings buys Simpsonville industrial building",
@@ -3129,13 +3233,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:196h"
+        "-stale:200h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "7c68bf413971",
-      "age_hours": 195.5
+      "age_hours": 200.1
     },
     {
       "title": "Crispy the Elf continues holiday adventures across Laurens County",
@@ -3152,13 +3256,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:197h"
+        "-stale:202h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "4f5c685ec9e6",
-      "age_hours": 197.5
+      "age_hours": 202.1
     },
     {
       "title": "First responders hand out 5,000 holiday toys",
@@ -3176,13 +3280,13 @@
       "tier": "logged",
       "signals": [
         "commercial_structure:police department",
-        "-stale:199h"
+        "-stale:204h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "016f65ba734b",
-      "age_hours": 199.5
+      "age_hours": 204.1
     },
     {
       "title": "Flood Warning issued December 22 at 12:07AM EST by NWS Charleston SC",
@@ -3202,7 +3306,7 @@
         "water_signals:flooding",
         "coverage:8_outlets",
         "nws:capped",
-        "-stale:209h"
+        "-stale:214h"
       ],
       "llm": null,
       "cluster_size": 8,
@@ -3244,7 +3348,7 @@
         }
       ],
       "id": "75fb5300ec51",
-      "age_hours": 209.4
+      "age_hours": 214.0
     },
     {
       "title": "SC police sergeant fired after alleged misuse of license plate camera system",
@@ -3261,13 +3365,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:212h"
+        "-stale:216h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "ae4ab5569d76",
-      "age_hours": 211.8
+      "age_hours": 216.4
     },
     {
       "title": "\u2018I miss my home\u2019: Summerville woman still homeless one year after house fire, filing suit against insurance company",
@@ -3285,7 +3389,7 @@
       "tier": "logged",
       "signals": [
         "-stale:last year",
-        "-stale:215h"
+        "-stale:219h"
       ],
       "llm": null,
       "cluster_size": 2,
@@ -3297,7 +3401,7 @@
         }
       ],
       "id": "34ae561d1246",
-      "age_hours": 214.8
+      "age_hours": 219.4
     },
     {
       "title": "Simpsonville firefighters host children's safety event",
@@ -3314,7 +3418,7 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:216h"
+        "-stale:221h"
       ],
       "llm": null,
       "cluster_size": 2,
@@ -3326,7 +3430,7 @@
         }
       ],
       "id": "9e6dcf2b7116",
-      "age_hours": 216.1
+      "age_hours": 220.6
     },
     {
       "title": "Mount Pleasant puts pause on fiber optic installs after water lines, internet cables cut",
@@ -3343,13 +3447,13 @@
       "score": 0.0,
       "tier": "logged",
       "signals": [
-        "-stale:218h"
+        "-stale:223h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "a8f7c191e582",
-      "age_hours": 218.0
+      "age_hours": 222.6
     },
     {
       "title": "Midlands man given federal sentence for robbery, pointing a firearm at FBI source",
@@ -3367,13 +3471,13 @@
       "tier": "logged",
       "signals": [
         "-not_a_loss:sentenced",
-        "-stale:218h"
+        "-stale:223h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "54ca10ee47ad",
-      "age_hours": 218.3
+      "age_hours": 222.9
     },
     {
       "title": "Man, 26, sentenced to 8 years after robbing FBI source",
@@ -3391,37 +3495,13 @@
       "tier": "logged",
       "signals": [
         "-not_a_loss:sentenced",
-        "-stale:219h"
+        "-stale:223h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "584a3c969ac9",
-      "age_hours": 218.8
-    },
-    {
-      "title": "One person transported as crews fight two-alarm fire on Clemson Avenue",
-      "url": "https://www.wltx.com/article/news/local/one-person-transported-crews-fight-two-alarm-fire-clemson-avenue/101-155acdf1-6126-49c9-a288-00a627af0ee4",
-      "source": "WLTX News 19",
-      "source_type": "outlet",
-      "published": "2026-12-21T00:35:32+00:00",
-      "summary": "The Columbia-Richland Fire Department upgraded the fire to two alarms Sunday night. Authorities haven't released the condition of the person who was transported.",
-      "category": "fire",
-      "place": "Clemson",
-      "county": "Pickens",
-      "query": "outlet:WLTX News 19",
-      "first_seen": "2026-12-21T00:43:35.239136+00:00",
-      "score": 0.0,
-      "tier": "logged",
-      "signals": [
-        "alarm_level:two-alarm",
-        "-stale:238h"
-      ],
-      "llm": null,
-      "cluster_size": 1,
-      "related": [],
-      "id": "2a89d9db6550",
-      "age_hours": 237.9
+      "age_hours": 223.4
     },
     {
       "title": "25 displaced after North Charleston apartment fire a week before Christmas",
@@ -3440,13 +3520,13 @@
       "signals": [
         "scale:displaced",
         "large_multifamily:apartment building",
-        "-stale:315h"
+        "-stale:320h"
       ],
       "llm": null,
       "cluster_size": 1,
       "related": [],
       "id": "cfede0584007",
-      "age_hours": 315.5
+      "age_hours": 320.1
     }
   ]
 }
