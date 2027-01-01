@@ -3874,5 +3874,100 @@
     "related": [],
     "id": "222b38c9d362",
     "age_hours": 9.5
+  },
+  {
+    "title": "Flood Warning issued January 1 at 9:06AM EST until January 4 at 10:00PM EST by NWS Wilmington NC",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1d5c10d7ca7f4877cfb15f851a857952757984dd.001.1",
+    "source": "National Weather Service",
+    "source_type": "nws",
+    "published": "2027-01-01T09:06:00-05:00",
+    "summary": "...The Flood Warning is extended for the following rivers in South\nCarolina...\n\nGreat Pee Dee River At Pee Dee affecting Florence and Marion\nCounties.\n\n...The Flood Warning continues for the following rivers in North\nCarolina...\n\nNortheast Cape Fear River Near Burgaw affecting Pender County.\n\nLumber River Near Lumberton affecting Robeson County.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Great Pee Dee River at Pee Dee.\n\n* WHEN...Until Monday evening.\n\n* IMPACTS...At 20.0 feet, Flood waters will affect swamplands and\nlogging interests. Flood waters will aff",
+    "category": "water",
+    "place": "Florence, SC",
+    "county": "Florence",
+    "query": "nws:alerts",
+    "first_seen": "2027-01-01T15:56:21.430474+00:00",
+    "score": 14.0,
+    "tier": "logged",
+    "signals": [
+      "water_signals:flooding",
+      "nws:capped"
+    ],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "15674d4ccf2b",
+    "age_hours": 1.8
+  },
+  {
+    "title": "Deputies searching for multiple suspects after shots fired into Simpsonville home",
+    "url": "https://www.foxcarolina.com/2027/01/01/deputies-searching-multiple-suspects-after-shots-fired-into-simpsonville-home/",
+    "source": "FOX Carolina",
+    "source_type": "outlet",
+    "published": "2027-01-01T13:18:30+00:00",
+    "summary": "The Greenville County Sheriff\u2019s Office is looking for multiple suspects after shots were fired into a Simpsonville home on New Year\u2019s Eve.",
+    "category": "fire",
+    "place": "Simpsonville",
+    "county": "Greenville",
+    "query": "outlet:FOX Carolina",
+    "first_seen": "2027-01-01T15:55:59.072570+00:00",
+    "score": 0.0,
+    "tier": "logged",
+    "signals": [],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "91f897562dc0",
+    "age_hours": 2.6
+  },
+  {
+    "title": "Fire damages Horry County home",
+    "url": "https://www.wmbfnews.com/2027/01/01/fire-damages-horry-county-home/",
+    "source": "WMBF News",
+    "source_type": "outlet",
+    "published": "2027-01-01T12:03:36+00:00",
+    "summary": "A Thursday night fire damaged a home in the Little River area.",
+    "category": "fire",
+    "place": "Little River",
+    "county": "Horry",
+    "query": "outlet:WMBF News",
+    "first_seen": "2027-01-01T15:55:59.951053+00:00",
+    "score": 0.0,
+    "tier": "logged",
+    "signals": [],
+    "llm": null,
+    "cluster_size": 1,
+    "related": [],
+    "id": "82af31661b62",
+    "age_hours": 3.9
+  },
+  {
+    "title": "Shots fired into Greenville County home on New Year's Eve, deputies say",
+    "url": "https://www.wyff4.com/article/deputies-shots-fired-into-south-carolina-home-on-new-years-eve/74826110",
+    "source": "WYFF News 4",
+    "source_type": "outlet",
+    "published": "2027-01-01T10:09:00+00:00",
+    "summary": "GREENVILLE COUNTY, S.C. (WSPA) \u2013 An investigation is underway after several shots were fired into a home on New Year's Eve in Greenville County. According to the Greenville County Sheriff\u2019s Office, deputies responded to the 200 block of Dairwood Drive around 11:37 p.m. after receiving a 911 call reporting shots fired into a residence. Authorities [...]",
+    "category": "fire",
+    "place": "Simpsonville",
+    "county": "Greenville",
+    "query": "outlet:WYFF News 4",
+    "first_seen": "2027-01-01T15:55:58.145202+00:00",
+    "score": 0.0,
+    "tier": "logged",
+    "signals": [
+      "-single_family:residence"
+    ],
+    "llm": null,
+    "cluster_size": 2,
+    "related": [
+      {
+        "title": "Suspects flee after shots fired into Greenville Co. home on New Year's Eve",
+        "url": "https://www.wspa.com/news/suspects-flee-after-shots-fired-into-greenville-co-home-on-new-years-eve/",
+        "source": "WSPA 7News"
+      }
+    ],
+    "id": "39a9f2868d60",
+    "age_hours": 5.8
   }
 ]
